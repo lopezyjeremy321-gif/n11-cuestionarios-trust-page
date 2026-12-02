@@ -1,0 +1,68 @@
+{
+ "fuente": "pp12-cuestionarios-seguridad (salida/propuestas-sq.json y verificacion/cuestionarios.json), copiado 2026-12-02",
+ "filas": [
+  {
+   "id": "SQ-042",
+   "pregunta": "Is multi-factor authentication required for all employee access to production systems?",
+   "respuesta": "Yes",
+   "citas": [
+    "AC-02"
+   ],
+   "cita_texto": "POL-AC §AC-02 «Multi-factor authentication for employees»",
+   "confianza": "media",
+   "revision": true
+  },
+  {
+   "id": "SQ-107",
+   "pregunta": "How often do you test restoring data from backups?",
+   "respuesta": "Partial",
+   "citas": [
+    "BC-05"
+   ],
+   "cita_texto": "POL-BC §BC-05 «Backup restore testing»",
+   "confianza": "alta",
+   "revision": false
+  },
+  {
+   "id": "SQ-055",
+   "pregunta": "How often is your application penetration tested by an independent party?",
+   "respuesta": "No",
+   "citas": [
+    "SD-09"
+   ],
+   "cita_texto": "POL-SD §SD-09 «Third-party penetration testing»",
+   "confianza": "media",
+   "revision": true
+  },
+  {
+   "id": "SQ-001",
+   "pregunta": "Does your company have a named executive who is accountable for information security?",
+   "respuesta": "",
+   "citas": [],
+   "cita_texto": "",
+   "confianza": "baja",
+   "revision": true
+  },
+  {
+   "id": "SQ-129",
+   "pregunta": "Do you use customer data to train machine learning models or for any purpose beyond providing the service?",
+   "respuesta": "Yes",
+   "citas": [
+    "PRV-07"
+   ],
+   "cita_texto": "POL-PRV §PRV-07 «No sale or secondary use»",
+   "confianza": "media",
+   "revision": true
+  }
+ ],
+ "cifras": {
+  "preguntas": 200,
+  "cobertura_pct": 86.0,
+  "propuestas_con_cita_correcta_pct": 86.6,
+  "a_revision_humana_pct": 48.5,
+  "con_evidencia_registrada_pct": 78.5,
+  "yes_sin_evidencia": 0,
+  "control_cita_pct": 85.4,
+  "segundos_150": 2.88
+ }
+}

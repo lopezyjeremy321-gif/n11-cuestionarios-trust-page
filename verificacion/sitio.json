@@ -1,0 +1,141 @@
+{
+ "axe": {
+  "/security-questionnaires/ light": [],
+  "/es/cuestionarios-seguridad/ light": [],
+  "/ light": [],
+  "/es/ light": [],
+  "/security-questionnaires/ dark": [],
+  "/es/cuestionarios-seguridad/ dark": [],
+  "/ dark": [],
+  "/es/ dark": []
+ },
+ "movil /security-questionnaires/": true,
+ "movil /es/cuestionarios-seguridad/": true,
+ "movil /": true,
+ "movil /es/": true,
+ "estimador": {
+  "inicial": {
+   "nivel": "Hasta 250 preguntas",
+   "precio": "US$500",
+   "extras": "—",
+   "total": "US$500",
+   "plazo": "72 horas",
+   "plan": "Base a US$400/mes le saldría más barato que pagar por cuestionario (US$500/mes)."
+  },
+  "casos": [
+   {
+    "entrada": {
+     "preguntas": "200",
+     "evidencias": "no",
+     "politicas": "ninguna",
+     "trust": "si",
+     "urgente": "no",
+     "por_mes": "1"
+    },
+    "pagina": {
+     "nivel": "Hasta 250 preguntas",
+     "precio": "US$500",
+     "extras": "US$500",
+     "total": "US$1.000",
+     "plazo": "120 horas",
+     "plan": "Base a US$400/mes le saldría más barato que pagar por cuestionario (US$500/mes)."
+    },
+    "python": {
+     "nivel": "hasta250",
+     "precio": 500,
+     "extras": 500,
+     "total": 1000,
+     "horas": 120,
+     "urgente": false,
+     "plan": "base",
+     "plan_precio": 400,
+     "suelto_mes": 500,
+     "plan_conviene": true
+    },
+    "iguales": true
+   },
+   {
+    "entrada": {
+     "preguntas": "80",
+     "evidencias": "no",
+     "politicas": "completas",
+     "trust": "no",
+     "urgente": "si",
+     "por_mes": "1"
+    },
+    "pagina": {
+     "nivel": "Hasta 100 preguntas",
+     "precio": "US$375",
+     "extras": "—",
+     "total": "US$375",
+     "plazo": "24 horas",
+     "plan": "Base cuesta US$400/mes; por ahora sale más barato por cuestionario (US$375/mes)."
+    },
+    "python": {
+     "nivel": "hasta100",
+     "precio": 375,
+     "extras": 0,
+     "total": 375,
+     "horas": 24,
+     "urgente": true,
+     "plan": "base",
+     "plan_precio": 400,
+     "suelto_mes": 375,
+     "plan_conviene": false
+    },
+    "iguales": true
+   },
+   {
+    "entrada": {
+     "preguntas": "320",
+     "evidencias": "si",
+     "politicas": "algunas",
+     "trust": "no",
+     "urgente": "no",
+     "por_mes": "3"
+    },
+    "pagina": {
+     "nivel": "Con recopilación de evidencias",
+     "precio": "US$800",
+     "extras": "US$150",
+     "total": "US$950",
+     "plazo": "96 horas",
+     "plan": "Pro a US$900/mes le saldría más barato que pagar por cuestionario (US$2.400/mes)."
+    },
+    "python": {
+     "nivel": "evidencias",
+     "precio": 800,
+     "extras": 150,
+     "total": 950,
+     "horas": 96,
+     "urgente": false,
+     "plan": "pro",
+     "plan_precio": 900,
+     "suelto_mes": 2400,
+     "plan_conviene": true
+    },
+    "iguales": true
+   }
+  ],
+  "envio": {
+   "mailto_a_jeremy": true,
+   "lleva_empresa": true,
+   "lleva_estimacion": true
+  }
+ },
+ "hoja": {
+  "filas": 5,
+  "sello": 1
+ },
+ "archivos": {
+  "/docs/CONTRATO.md": true,
+  "/docs/NDA.md": true,
+  "/docs/CUESTIONARIO-ENTRADA.md": true,
+  "/docs/PROCESO.md": true,
+  "/docs/TRUST-PAGE.md": true,
+  "/docs/politicas/01-information-security-policy.md": true,
+  "/docs/politicas/08-data-protection-retention-policy.md": true
+ },
+ "errores_js": [],
+ "axe_total": 0
+}

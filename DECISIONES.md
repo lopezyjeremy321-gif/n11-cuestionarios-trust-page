@@ -13,3 +13,20 @@
 | 2026-12-02 | Contrato: el cliente responde de la veracidad, aprobación por respuesta, Jeremy no audita ni certifica ni entra en portales, confidencialidad (sin enviar documentos a IA de terceros sin consentimiento, borrado a 30 días), responsabilidad limitada a lo pagado. | Lo pide el prompt; el riesgo principal es declarar controles que no existen. Debe revisarlo un abogado. |
 | 2026-12-02 | Paquete de 8 políticas en inglés, marcadas «DRAFT TEMPLATE … Not in effect until approved», con marcadores `{{...}}` y opciones «[Choose one]» honestas (p. ej. «no pentest yet»). | Que una plantilla no lleve al cliente a declarar algo que no hace. Un test exige el aviso en las 8. |
 | 2026-12-02 | Fuentes: Spectral 700, Wix Madefor Text 400/700, Kode Mono 400 (OFL-1.1, Fontsource vía jsDelivr). Puerto 4621. | No usadas antes; rango de puertos asignado 4620–4629. |
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| Security questionnaire · up to 100 questions | US$300 | https://www.creem.io/payment/prod_OUlZZlkq1tHb3B8QpFpkV |
+| Security questionnaire · up to 250 questions | US$500 | https://www.creem.io/payment/prod_2MKkYuZ0dajSwD5X5Q1vdC |
+| Security questionnaire · 250+ or with evidence pack | US$800 | https://www.creem.io/payment/prod_2cCRkaUDx23oCNOWvhByT1 |
+| Starter policy pack adaptation | US$300 | https://www.creem.io/payment/prod_3qe9gXWbg5zhwR5EhPJpDJ |
+| Trust page setup | US$200 | https://www.creem.io/payment/prod_7jme6jBd95FZJ86cRVrfTm |
+| Questionnaire plan · Base | US$400/mes | https://www.creem.io/payment/prod_rw7po1yBGpbeUDUDObu2V |
+| Questionnaire plan · Pro | US$900/mes | https://www.creem.io/payment/prod_34jA1ZU7FTlSb1nnUNNGFp |
+

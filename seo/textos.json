@@ -1,0 +1,18 @@
+{
+  "/security-questionnaires/": {
+    "title": "Security questionnaire answers for startups before SOC 2",
+    "description": "Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups selling to enterprise without SOC 2. From US$300."
+  },
+  "/": {
+    "title": "Security questionnaire answers for startups before SOC 2",
+    "description": "Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups selling to enterprise without SOC 2. From US$300."
+  },
+  "/es/cuestionarios-seguridad/": {
+    "title": "Respuestas a cuestionarios de seguridad sin tener SOC 2",
+    "description": "Respuestas citadas de sus propias políticas, aprobadas por usted y de vuelta en 48–72 horas. Para startups B2B que venden a empresas grandes. Desde US$300."
+  },
+  "/es/": {
+    "title": "Respuestas a cuestionarios de seguridad sin tener SOC 2",
+    "description": "Respuestas citadas de sus propias políticas, aprobadas por usted y de vuelta en 48–72 horas. Para startups B2B que venden a empresas grandes. Desde US$300."
+  }
+}

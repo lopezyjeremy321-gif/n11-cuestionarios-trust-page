@@ -1,0 +1,13 @@
+# Security questionnaire answers for startups before SOC 2
+
+> Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups selling to enterprise without SOC 2. From US$300.
+
+## Pages
+- [Security questionnaire answers for startups before SOC 2](https://n11-cuestionarios-trust-page.vercel.app/security-questionnaires/): Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups selling to enterprise without SOC 2. From US$300.
+- [Respuestas a cuestionarios de seguridad sin tener SOC 2](https://n11-cuestionarios-trust-page.vercel.app/es/cuestionarios-seguridad/): Respuestas citadas de sus propias políticas, aprobadas por usted y de vuelta en 48–72 horas. Para startups B2B que venden a empresas grandes. Desde US$300.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->

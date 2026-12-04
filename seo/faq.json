@@ -1,18 +1,406 @@
 {
   "/": [
-    {"q": "How much does it cost to have a 200-question security questionnaire answered for an enterprise deal?", "a": "Up to 250 questions costs US$500 with a 72-hour turnaround. Up to 100 questions is US$300 in 48 hours, and more than 250 questions or a questionnaire with evidence collection is US$800. These are opening prices."},
-    {"q": "How long does it take to complete a vendor security questionnaire if I'm a startup without SOC 2?", "a": "48 hours up to 100 questions and 72 hours up to 250 and above, plus 48 hours past 400. The clock starts when I have the questionnaire and your documents; a 24-hour rush is available up to 100 questions with policies ready, for 25% more."},
-    {"q": "Can you work with security questionnaires in Excel, PDF or a customer portal export?", "a": "Yes: Excel, CSV, PDF or a portal export. Your file comes back in its original format with approved answers only, plus a library of approved answers for the next questionnaire."},
-    {"q": "Will you submit the answers to my customer or log in to their vendor portal for me?", "a": "No. I don't submit answers to your customer or log in to their portal for you; you approve, edit or reject every answer before it goes out."},
-    {"q": "Does a questionnaire answering service give me a SOC 2 or ISO 27001 report?", "a": "No. I don't audit or attest anything, or issue SOC 2 or ISO 27001 reports, and this is not legal advice. It is for B2B startups that need to answer questionnaires before having SOC 2."},
-    {"q": "How much does a security trust page cost and who publishes it on my domain?", "a": "Trust page setup is US$200 one-time. It lists controls, subprocessors, documents under NDA, roadmap and security contact from the same policies as your answers, and you publish it on your own domain by changing the DNS yourself."}
+    {
+      "q": "How much does it cost to have a 200-question security questionnaire answered for an enterprise deal?",
+      "a": "Up to 250 questions costs US$500 with a 72-hour turnaround. Up to 100 questions is US$300 in 48 hours, and more than 250 questions or a questionnaire with evidence collection is US$800. These are opening prices."
+    },
+    {
+      "q": "How long does it take to complete a vendor security questionnaire if I'm a startup without SOC 2?",
+      "a": "48 hours up to 100 questions and 72 hours up to 250 and above, plus 48 hours past 400. The clock starts when I have the questionnaire and your documents; a 24-hour rush is available up to 100 questions with policies ready, for 25% more."
+    },
+    {
+      "q": "Can you work with security questionnaires in Excel, PDF or a customer portal export?",
+      "a": "Yes: Excel, CSV, PDF or a portal export. Your file comes back in its original format with approved answers only, plus a library of approved answers for the next questionnaire."
+    },
+    {
+      "q": "Will you submit the answers to my customer or log in to their vendor portal for me?",
+      "a": "No. I don't submit answers to your customer or log in to their portal for you; you approve, edit or reject every answer before it goes out."
+    },
+    {
+      "q": "Does a questionnaire answering service give me a SOC 2 or ISO 27001 report?",
+      "a": "No. I don't audit or attest anything, or issue SOC 2 or ISO 27001 reports, and this is not legal advice. It is for B2B startups that need to answer questionnaires before having SOC 2."
+    },
+    {
+      "q": "How much does a security trust page cost and who publishes it on my domain?",
+      "a": "Trust page setup is US$200 one-time. It lists controls, subprocessors, documents under NDA, roadmap and security contact from the same policies as your answers, and you publish it on your own domain by changing the DNS yourself."
+    },
+    {
+      "q": "Who is this security questionnaire service built for?",
+      "a": "B2B startups of roughly 5 to 30 people that sell to large companies before they have SOC 2. If a prospect sent you a long vendor questionnaire and nobody on the team owns security full time, this is the case it covers."
+    },
+    {
+      "q": "What does an enterprise vendor security questionnaire usually ask about?",
+      "a": "Typically access control and MFA, encryption, backups and restore tests, incident response, secure development, vendor and subprocessor management, data retention and who is accountable for security. Many run 100 to 300 questions with a deadline."
+    },
+    {
+      "q": "What is the real risk of answering a security questionnaire too optimistically?",
+      "a": "Answering Yes to a control you don't actually operate. Questionnaire answers often end up referenced in the contract, so an unsupported Yes can become a contractual problem later. This is a general caution, not legal advice."
+    },
+    {
+      "q": "Is it better to answer Partial or Planned than Yes on a security questionnaire?",
+      "a": "When the control is not fully in place, yes. An honest Partial or Planned, ideally with a date or roadmap item, is easier to defend than a Yes you cannot back with a document or evidence."
+    },
+    {
+      "q": "How does the assistant decide between Yes, Partial and No for each question?",
+      "a": "It looks for the policy or evidence record that supports an answer and proposes Yes, Partial or No with the document and section it relies on. If nothing supports an answer, it marks the question as requiring owner input instead of guessing."
+    },
+    {
+      "q": "What happens to questions the assistant cannot answer from my documents?",
+      "a": "They are flagged as requiring owner input. I review everything and send you a short list of questions only you can answer, by a 30-minute call or in writing, and nothing is filled in until you decide."
+    },
+    {
+      "q": "Do you use AI to answer security questionnaires, and where does it run?",
+      "a": "Yes, an assistant drafts the answers, but it runs on my own computer. Your documents are not sent to third-party AI services without your written consent, and they are not used to train any model."
+    },
+    {
+      "q": "Can we sign an NDA before sending you our security policies?",
+      "a": "Yes. A mutual NDA template is available and can be signed before you share any document. The questionnaire and your policies are treated as confidential information either way."
+    },
+    {
+      "q": "What happens to our documents after the questionnaire is delivered?",
+      "a": "They are deleted within 30 days of the end of the engagement and the deletion is confirmed in writing. On a monthly plan they may be kept encrypted so the answer library stays current."
+    },
+    {
+      "q": "What do I need to send to get started on a security questionnaire?",
+      "a": "The questionnaire file, whatever policies and evidence you have, and the intake form: company, approver name and role, approver email, cloud provider and where customer data lives, the format and your deadline."
+    },
+    {
+      "q": "Who should be the approver for our security questionnaire answers?",
+      "a": "Someone who can speak for how the company actually operates, usually a founder, CTO or head of engineering. The approver signs off each answer individually and the approval is recorded with date and name."
+    },
+    {
+      "q": "What exactly do I receive at the end of a questionnaire engagement?",
+      "a": "Your questionnaire in its original format containing only the approved answers, plus a library of approved answers with their sources that you can reuse for the next questionnaire."
+    },
+    {
+      "q": "What is an approved answer library and why would I want one?",
+      "a": "It is the set of answers your approver signed off, each tied to the policy or evidence it relies on. When the next questionnaire arrives, many questions repeat, so you start from vetted answers instead of a blank sheet."
+    },
+    {
+      "q": "Are revisions included if my customer pushes back on an answer?",
+      "a": "One round of revisions is included in the service agreement. Follow-up questions from your customer can be reviewed against the same documents and the approved library."
+    },
+    {
+      "q": "Does the turnaround clock keep running while I answer the owner questions?",
+      "a": "No. The delivery time counts from receipt of the questionnaire and your documents, and time spent waiting for owner input is excluded under the service agreement."
+    },
+    {
+      "q": "How much does it cost to answer a 450-question security questionnaire?",
+      "a": "More than 250 questions is the US$800 tier. Above 400 questions the turnaround adds 48 hours to the 72-hour base, so plan for about five days from when I have the questionnaire and your documents."
+    },
+    {
+      "q": "What counts as evidence collection in a security questionnaire?",
+      "a": "It is when the customer asks you to attach proof such as screenshots, configuration exports or reports alongside the answers. A questionnaire that requires evidence is priced at US$800 with a 72-hour turnaround."
+    },
+    {
+      "q": "Can I get a security questionnaire answered in 24 hours?",
+      "a": "Yes, for questionnaires up to 100 questions when your policies are already in place, as a rush add-on for 25% more than the standard price."
+    },
+    {
+      "q": "We have no written security policies at all. Can you still help?",
+      "a": "Yes. The starter policy pack adapts 8 templates to your company as drafts for you to adopt, for US$300 and 48 extra hours. Nothing is presented as in place until you approve it."
+    },
+    {
+      "q": "Which policies are in the starter security policy pack?",
+      "a": "Eight drafts: information security, access control, encryption and keys, incident response, business continuity and backups, vendors and subprocessors, secure development, and data protection and retention."
+    },
+    {
+      "q": "How much does the policy pack cost if we already have some policies?",
+      "a": "US$150 instead of US$300 when you already have part of a policy set; the pack adapts the missing pieces as drafts and adds about 48 hours to the turnaround."
+    },
+    {
+      "q": "Do the starter policy templates take effect automatically once you adapt them?",
+      "a": "No. They are drafts that only take effect when your company adopts them. Delete or change anything that is not true today, since the answers will cite what you adopt."
+    },
+    {
+      "q": "Can you write a Yes for a control we plan to implement next quarter?",
+      "a": "No. The rule is no document, no Yes. If the control is planned, the answer says Planned or Partial; if you want a Yes, the control first has to be written down as a policy or signed evidence note."
+    },
+    {
+      "q": "What is a security trust page and what goes on it?",
+      "a": "A public page that answers many questionnaire topics up front: controls, subprocessors, documents available under NDA, a security roadmap and a security contact. Mine is generated from the same policies as your answers."
+    },
+    {
+      "q": "Why would a trust page and questionnaire answers contradict each other, and how do you avoid it?",
+      "a": "They drift when written separately by different people. Here both come from the same approved policies, and a control only shows In place on the trust page when there is evidence for it."
+    },
+    {
+      "q": "Can I see an example of a trust page before buying one?",
+      "a": "Yes. The page links an example trust page for a fictitious company, so you can see the layout and sections before ordering one for your domain."
+    },
+    {
+      "q": "Do I need to give you access to my DNS or hosting for the trust page?",
+      "a": "No. You publish the trust page on your own domain and make the DNS change yourself; I never need access to your DNS or hosting."
+    },
+    {
+      "q": "What is included in the US$400 per month questionnaire plan?",
+      "a": "The Base plan includes the answer library, the trust page kept up to date and one questionnaire per month of up to 250 questions."
+    },
+    {
+      "q": "When does the US$900 Pro plan make more sense than paying per questionnaire?",
+      "a": "When you expect several questionnaires a month. Pro covers the answer library, the trust page and up to 3 questionnaires per month of any size, while one-time orders run US$300 to US$800 each."
+    },
+    {
+      "q": "How do I cancel a monthly questionnaire plan?",
+      "a": "Give notice; under the service agreement a monthly plan ends at the end of the month in which either party gives notice."
+    },
+    {
+      "q": "How do I pay, and do I get an invoice for the questionnaire service?",
+      "a": "Payment is through Creem secure checkout. Creem acts as merchant of record, so it handles sales tax and issues the invoices."
+    },
+    {
+      "q": "Does the online estimator send my questionnaire details anywhere?",
+      "a": "No. Changing the answers only shows price and turnaround; the button opens an email with your answers in your own mail client. Nothing is sent from the page and nothing is stored."
+    },
+    {
+      "q": "What time zone do you work in for questionnaire deadlines?",
+      "a": "Dominican Republic time, UTC-4. Tell me your customer's deadline in the intake form so the turnaround can be planned against it."
+    },
+    {
+      "q": "Who is liable if an approved answer turns out to be wrong?",
+      "a": "Your company is responsible for the truth of every answer it approves. The service agreement limits the provider's liability to the fees paid for the affected order; have your lawyer review it, as this is not legal advice."
+    },
+    {
+      "q": "Is the PP12 demo a real client?",
+      "a": "No. The demo uses a fictitious company with 10 policies and 35 evidence records. The five rows shown on the page come from its 150-question run, exactly as the assistant proposed them."
+    },
+    {
+      "q": "How accurate were the drafted answers in the 200-question test?",
+      "a": "On the fictitious company, 86.6% of proposed answers cited the right policy paragraph, 86.0% of questions got a proposal with a citation, 48.5% were flagged for the owner, and no Yes was given without evidence."
+    },
+    {
+      "q": "Why do you flag so many answers for the owner to check?",
+      "a": "Because a wrong Yes costs more than a check. In the demo one Yes about using customer data was wrong and got flagged; that is exactly why every answer goes through your approver."
+    },
+    {
+      "q": "Will answering questionnaires without SOC 2 make enterprise buyers reject us?",
+      "a": "It depends on the buyer, and nobody can promise the outcome. Clear, consistent answers backed by your own policies, a trust page and an honest roadmap usually give a security reviewer more to work with than vague Yes answers."
+    },
+    {
+      "q": "Should we get SOC 2 or just answer questionnaires for now?",
+      "a": "That is a business decision. SOC 2 typically costs US$25k or more in the first year according to vendors such as Drata; answering questionnaires well is a way to keep deals moving in the meantime, not a substitute for an audit."
+    },
+    {
+      "q": "What is the difference between a security questionnaire and a SOC 2 report?",
+      "a": "A questionnaire is your own self-description of controls, answered for one customer. A SOC 2 report is an independent auditor's opinion on your controls. This service helps with the first and does not produce the second."
+    },
+    {
+      "q": "Can you help with standard questionnaires like SIG or CAIQ?",
+      "a": "If you can send it as Excel, CSV, PDF, Word or a portal export, it can be drafted the same way: each answer tied to your documents, flagged where evidence is missing, and returned in its original format."
+    },
+    {
+      "q": "How do I answer a question about penetration testing if we have never had one?",
+      "a": "Say so honestly, for example No or Planned with a target date if one is decided. In the demo, the pentest question was answered No from the secure development policy and flagged for the owner to confirm."
+    },
+    {
+      "q": "What should I answer if the questionnaire asks whether we use customer data to train AI models?",
+      "a": "Only what your written data policy and actual practice support. It is a common question now, and in the demo the assistant's Yes on it was wrong and flagged, which is why the approver must confirm it."
+    },
+    {
+      "q": "Does the questionnaire service cover legal terms like the DPA or the MSA?",
+      "a": "No. I do not give legal advice or negotiate contract terms; data processing agreements and contract clauses should go to your lawyer."
+    }
   ],
   "/es/": [
-    {"q": "¿Cuánto cuesta que me respondan un cuestionario de seguridad de 200 preguntas para una venta enterprise?", "a": "Hasta 250 preguntas cuesta US$500, con plazo de 72 horas. Hasta 100 preguntas son US$300 en 48 horas, y más de 250 preguntas o con recopilación de evidencias US$800. Son precios de apertura."},
-    {"q": "¿Cuánto tarda responder un cuestionario de seguridad de proveedores si mi startup no tiene SOC 2?", "a": "48 horas hasta 100 preguntas y 72 horas hasta 250 y más, con 48 horas extra pasadas las 400. El reloj empieza cuando tengo el cuestionario y sus documentos; hay urgente en 24 horas hasta 100 preguntas con políticas, por un 25 % más."},
-    {"q": "¿Pueden trabajar con cuestionarios de seguridad en Excel, PDF o exportados de un portal del cliente?", "a": "Sí: Excel, CSV, PDF o exportación del portal. Su archivo vuelve en su formato original solo con las respuestas aprobadas, más una biblioteca de respuestas aprobadas para el próximo cuestionario."},
-    {"q": "¿Envían ustedes las respuestas a mi cliente o entran en su portal de proveedores por mí?", "a": "No. No envío las respuestas a su cliente ni entro en su portal por usted; usted aprueba, edita o rechaza cada respuesta antes de que salga."},
-    {"q": "¿Un servicio de respuesta de cuestionarios me da un informe SOC 2 o ISO 27001?", "a": "No. No audito nada ni emito informes SOC 2 o ISO 27001, y no es asesoría legal. Es para startups B2B que necesitan responder cuestionarios antes de tener SOC 2."},
-    {"q": "¿Cuánto cuesta una trust page de seguridad y quién la publica en mi dominio?", "a": "La trust page cuesta US$200 una vez. Muestra controles, subprocesadores, documentos bajo NDA, hoja de ruta y contacto de seguridad a partir de las mismas políticas que sus respuestas, y la publica usted en su dominio cambiando el DNS."}
+    {
+      "q": "¿Cuánto cuesta que me respondan un cuestionario de seguridad de 200 preguntas para una venta enterprise?",
+      "a": "Hasta 250 preguntas cuesta US$500, con plazo de 72 horas. Hasta 100 preguntas son US$300 en 48 horas, y más de 250 preguntas o con recopilación de evidencias US$800. Son precios de apertura."
+    },
+    {
+      "q": "¿Cuánto tarda responder un cuestionario de seguridad de proveedores si mi startup no tiene SOC 2?",
+      "a": "48 horas hasta 100 preguntas y 72 horas hasta 250 y más, con 48 horas extra pasadas las 400. El reloj empieza cuando tengo el cuestionario y sus documentos; hay urgente en 24 horas hasta 100 preguntas con políticas, por un 25 % más."
+    },
+    {
+      "q": "¿Pueden trabajar con cuestionarios de seguridad en Excel, PDF o exportados de un portal del cliente?",
+      "a": "Sí: Excel, CSV, PDF o exportación del portal. Su archivo vuelve en su formato original solo con las respuestas aprobadas, más una biblioteca de respuestas aprobadas para el próximo cuestionario."
+    },
+    {
+      "q": "¿Envían ustedes las respuestas a mi cliente o entran en su portal de proveedores por mí?",
+      "a": "No. No envío las respuestas a su cliente ni entro en su portal por usted; usted aprueba, edita o rechaza cada respuesta antes de que salga."
+    },
+    {
+      "q": "¿Un servicio de respuesta de cuestionarios me da un informe SOC 2 o ISO 27001?",
+      "a": "No. No audito nada ni emito informes SOC 2 o ISO 27001, y no es asesoría legal. Es para startups B2B que necesitan responder cuestionarios antes de tener SOC 2."
+    },
+    {
+      "q": "¿Cuánto cuesta una trust page de seguridad y quién la publica en mi dominio?",
+      "a": "La trust page cuesta US$200 una vez. Muestra controles, subprocesadores, documentos bajo NDA, hoja de ruta y contacto de seguridad a partir de las mismas políticas que sus respuestas, y la publica usted en su dominio cambiando el DNS."
+    },
+    {
+      "q": "¿Para qué tipo de empresa es este servicio de cuestionarios de seguridad?",
+      "a": "Para startups B2B de unas 5 a 30 personas que venden a empresas grandes antes de tener SOC 2. Si un prospecto le mandó un cuestionario largo y nadie del equipo lleva seguridad a tiempo completo, es justo su caso."
+    },
+    {
+      "q": "¿Qué suele preguntar un cuestionario de seguridad de proveedores de una empresa grande?",
+      "a": "Normalmente control de acceso y MFA, cifrado, copias y pruebas de restauración, respuesta a incidentes, desarrollo seguro, proveedores y subprocesadores, retención de datos y quién responde por la seguridad. Muchos tienen 100 a 300 preguntas."
+    },
+    {
+      "q": "¿Cuál es el riesgo real de responder un cuestionario de seguridad con demasiado optimismo?",
+      "a": "Responder Sí a un control que no opera de verdad. Las respuestas suelen quedar referenciadas en el contrato, así que un Sí sin respaldo puede volverse un problema contractual. Es una advertencia general, no asesoría legal."
+    },
+    {
+      "q": "¿Es mejor responder Parcial o Planificado que Sí en un cuestionario de seguridad?",
+      "a": "Si el control no está completo, sí. Un Parcial o Planificado honesto, idealmente con fecha o punto de hoja de ruta, se defiende mejor que un Sí que no puede respaldar con un documento o evidencia."
+    },
+    {
+      "q": "¿Cómo decide el asistente entre Sí, Parcial y No en cada pregunta?",
+      "a": "Busca la política o el registro de evidencia que sostiene la respuesta y propone Sí, Parcial o No con el documento y la sección en que se basa. Si nada la sostiene, la marca como pendiente del dueño en vez de adivinar."
+    },
+    {
+      "q": "¿Qué pasa con las preguntas que el asistente no puede responder con mis documentos?",
+      "a": "Quedan marcadas como pendientes del dueño. Reviso todo y le envío una lista corta de preguntas que solo usted puede responder, en una llamada de 30 minutos o por escrito, y nada se rellena hasta que usted decida."
+    },
+    {
+      "q": "¿Usan inteligencia artificial para responder cuestionarios de seguridad y dónde se ejecuta?",
+      "a": "Sí, un asistente redacta las respuestas, pero corre en mi propia computadora. Sus documentos no se envían a servicios de IA de terceros sin su consentimiento por escrito ni se usan para entrenar ningún modelo."
+    },
+    {
+      "q": "¿Podemos firmar un NDA antes de enviarle nuestras políticas de seguridad?",
+      "a": "Sí. Hay una plantilla de NDA mutuo que se puede firmar antes de compartir cualquier documento. De todos modos, el cuestionario y sus políticas se tratan como información confidencial."
+    },
+    {
+      "q": "¿Qué pasa con nuestros documentos después de entregar el cuestionario?",
+      "a": "Se borran dentro de los 30 días siguientes al fin del encargo y el borrado se confirma por escrito. Con plan mensual pueden guardarse cifrados para mantener al día la biblioteca de respuestas."
+    },
+    {
+      "q": "¿Qué tengo que enviar para empezar con un cuestionario de seguridad?",
+      "a": "El archivo del cuestionario, las políticas y evidencias que tenga y el formulario de entrada: empresa, nombre y cargo del responsable que aprueba, su correo, proveedor de nube y dónde viven los datos de clientes, formato y fecha límite."
+    },
+    {
+      "q": "¿Quién debería aprobar las respuestas de nuestro cuestionario de seguridad?",
+      "a": "Alguien que pueda responder por cómo opera la empresa de verdad, normalmente un fundador, el CTO o quien dirige ingeniería. Aprueba cada respuesta una por una y queda registrada la fecha y el nombre."
+    },
+    {
+      "q": "¿Qué recibo exactamente al terminar un cuestionario?",
+      "a": "Su cuestionario en su formato original solo con las respuestas aprobadas, más una biblioteca de respuestas aprobadas con sus fuentes que puede reutilizar en el próximo cuestionario."
+    },
+    {
+      "q": "¿Qué es una biblioteca de respuestas aprobadas y para qué me sirve?",
+      "a": "Es el conjunto de respuestas que firmó su responsable, cada una ligada a la política o evidencia en que se basa. Cuando llega el siguiente cuestionario, muchas preguntas se repiten y usted parte de respuestas ya revisadas."
+    },
+    {
+      "q": "¿Incluye revisiones si mi cliente cuestiona alguna respuesta?",
+      "a": "El contrato de servicio incluye una ronda de revisiones. Las preguntas de seguimiento de su cliente se pueden revisar contra los mismos documentos y la biblioteca aprobada."
+    },
+    {
+      "q": "¿Sigue corriendo el plazo mientras respondo las preguntas del dueño?",
+      "a": "No. El plazo cuenta desde que recibo el cuestionario y sus documentos, y el tiempo esperando respuestas del dueño queda excluido según el contrato de servicio."
+    },
+    {
+      "q": "¿Cuánto cuesta responder un cuestionario de seguridad de 450 preguntas?",
+      "a": "Más de 250 preguntas es el nivel de US$800. Pasadas las 400 preguntas se suman 48 horas a las 72 de base, así que cuente unos cinco días desde que tengo el cuestionario y sus documentos."
+    },
+    {
+      "q": "¿Qué significa recopilación de evidencias en un cuestionario de seguridad?",
+      "a": "Es cuando el cliente pide adjuntar pruebas como capturas, exportaciones de configuración o informes junto a las respuestas. Un cuestionario con evidencias cuesta US$800 con plazo de 72 horas."
+    },
+    {
+      "q": "¿Me pueden responder un cuestionario de seguridad en 24 horas?",
+      "a": "Sí, en cuestionarios de hasta 100 preguntas cuando sus políticas ya existen, como servicio urgente por un 25 % más del precio normal."
+    },
+    {
+      "q": "No tenemos ninguna política de seguridad escrita. ¿Igual me pueden ayudar?",
+      "a": "Sí. El paquete inicial de políticas adapta 8 plantillas a su empresa como borradores para que las adopte, por US$300 y 48 horas extra. Nada se presenta como implantado hasta que usted lo aprueba."
+    },
+    {
+      "q": "¿Qué políticas trae el paquete inicial de políticas de seguridad?",
+      "a": "Ocho borradores: seguridad de la información, control de acceso, cifrado y claves, respuesta a incidentes, continuidad y copias de seguridad, proveedores y subprocesadores, desarrollo seguro, y protección y retención de datos."
+    },
+    {
+      "q": "¿Cuánto cuesta el paquete de políticas si ya tenemos algunas escritas?",
+      "a": "US$150 en lugar de US$300 cuando ya tiene parte de las políticas; el paquete adapta lo que falta como borradores y suma unas 48 horas al plazo."
+    },
+    {
+      "q": "¿Las plantillas de políticas entran en vigor automáticamente cuando las adaptan?",
+      "a": "No. Son borradores que solo valen cuando su empresa los adopta. Borre o cambie lo que hoy no sea cierto, porque las respuestas citarán lo que usted adopte."
+    },
+    {
+      "q": "¿Pueden poner Sí a un control que pensamos implantar el próximo trimestre?",
+      "a": "No. La regla es sin documento no hay Sí. Si el control está planificado, la respuesta dice Planificado o Parcial; si quiere un Sí, el control primero tiene que quedar escrito como política o nota de evidencia firmada."
+    },
+    {
+      "q": "¿Qué es una trust page de seguridad y qué incluye?",
+      "a": "Una página pública que responde de antemano muchos temas del cuestionario: controles, subprocesadores, documentos disponibles bajo NDA, hoja de ruta de seguridad y contacto de seguridad. La mía sale de las mismas políticas que sus respuestas."
+    },
+    {
+      "q": "¿Por qué la trust page y las respuestas del cuestionario podrían contradecirse y cómo lo evitan?",
+      "a": "Se desalinean cuando las escriben personas distintas por separado. Aquí ambas salen de las mismas políticas aprobadas, y un control solo aparece como implantado en la trust page si hay evidencia."
+    },
+    {
+      "q": "¿Puedo ver un ejemplo de trust page antes de comprarla?",
+      "a": "Sí. La página enlaza una trust page de ejemplo de una empresa ficticia, para que vea el diseño y las secciones antes de pedir la suya."
+    },
+    {
+      "q": "¿Necesito darle acceso a mi DNS o a mi hosting para la trust page?",
+      "a": "No. Usted publica la trust page en su propio dominio y hace el cambio de DNS; yo nunca necesito acceso a su DNS ni a su hosting."
+    },
+    {
+      "q": "¿Qué incluye el plan de cuestionarios de US$400 al mes?",
+      "a": "El plan Base incluye la biblioteca de respuestas, la trust page al día y un cuestionario al mes de hasta 250 preguntas."
+    },
+    {
+      "q": "¿Cuándo conviene el plan Pro de US$900 en vez de pagar por cuestionario?",
+      "a": "Cuando espera varios cuestionarios al mes. Pro cubre la biblioteca de respuestas, la trust page y hasta 3 cuestionarios al mes de cualquier tamaño, mientras que cada pedido suelto cuesta de US$300 a US$800."
+    },
+    {
+      "q": "¿Cómo cancelo un plan mensual de cuestionarios?",
+      "a": "Avisando; según el contrato de servicio, el plan mensual termina al final del mes en que cualquiera de las partes da el aviso."
+    },
+    {
+      "q": "¿Cómo pago y recibo factura por el servicio de cuestionarios?",
+      "a": "El pago es por el checkout seguro de Creem. Creem actúa como merchant of record, así que gestiona los impuestos y emite las facturas."
+    },
+    {
+      "q": "¿El estimador de la página envía los datos de mi cuestionario a algún sitio?",
+      "a": "No. Cambiar las respuestas solo muestra precio y plazo; el botón abre un correo con sus respuestas en su propio cliente de correo. La página no envía ni guarda nada."
+    },
+    {
+      "q": "¿En qué zona horaria trabajan para las fechas límite de los cuestionarios?",
+      "a": "En hora de República Dominicana, UTC-4. Indique la fecha límite de su cliente en el formulario de entrada para planificar el plazo en función de ella."
+    },
+    {
+      "q": "¿Quién responde si una respuesta aprobada resulta ser incorrecta?",
+      "a": "Su empresa responde por la veracidad de cada respuesta que aprueba. El contrato limita la responsabilidad del proveedor a lo pagado por el pedido afectado; que lo revise su abogado, esto no es asesoría legal."
+    },
+    {
+      "q": "¿La demo PP12 es un cliente real?",
+      "a": "No. La demo usa una empresa ficticia con 10 políticas y 35 registros de evidencia. Las cinco filas de la página salen de su prueba de 150 preguntas, tal como las propuso el asistente."
+    },
+    {
+      "q": "¿Qué tan precisas fueron las respuestas en la prueba de 200 preguntas?",
+      "a": "En la empresa ficticia, el 86,6 % de las respuestas propuestas citó el párrafo correcto, el 86,0 % de las preguntas recibió una propuesta con cita, el 48,5 % se marcó para el dueño y ningún Sí salió sin evidencia."
+    },
+    {
+      "q": "¿Por qué marcan tantas respuestas para que las revise el dueño?",
+      "a": "Porque un Sí equivocado cuesta más que una revisión. En la demo, un Sí sobre el uso de datos de clientes era incorrecto y quedó marcado; por eso cada respuesta pasa por su responsable."
+    },
+    {
+      "q": "¿Responder cuestionarios sin SOC 2 hará que los clientes enterprise nos rechacen?",
+      "a": "Depende del comprador y nadie puede prometer el resultado. Respuestas claras y coherentes con sus propias políticas, una trust page y una hoja de ruta honesta suelen darle al revisor de seguridad más que un Sí vago."
+    },
+    {
+      "q": "¿Conviene sacar SOC 2 ya o solo responder cuestionarios por ahora?",
+      "a": "Es una decisión de negocio. SOC 2 suele costar US$25k o más el primer año según proveedores como Drata; responder bien los cuestionarios permite avanzar ventas mientras tanto, pero no sustituye una auditoría."
+    },
+    {
+      "q": "¿Qué diferencia hay entre un cuestionario de seguridad y un informe SOC 2?",
+      "a": "El cuestionario es su propia descripción de controles para un cliente concreto. El informe SOC 2 es la opinión de un auditor independiente sobre sus controles. Este servicio ayuda con lo primero y no produce lo segundo."
+    },
+    {
+      "q": "¿Pueden ayudar con cuestionarios estándar como SIG o CAIQ?",
+      "a": "Si me lo envía en Excel, CSV, PDF, Word o exportado de un portal, se redacta igual: cada respuesta ligada a sus documentos, marcada donde falta evidencia y devuelta en su formato original."
+    },
+    {
+      "q": "¿Cómo respondo la pregunta de pruebas de penetración si nunca hemos hecho una?",
+      "a": "Con honestidad, por ejemplo No o Planificado con fecha si ya está decidida. En la demo, la pregunta de pentest se respondió No a partir de la política de desarrollo seguro y quedó marcada para que el dueño la confirmara."
+    },
+    {
+      "q": "¿Qué respondo si el cuestionario pregunta si usamos datos de clientes para entrenar modelos de IA?",
+      "a": "Solo lo que sostengan su política de datos escrita y su práctica real. Es una pregunta cada vez más común, y en la demo el Sí del asistente era incorrecto y quedó marcado, por eso debe confirmarlo el responsable."
+    },
+    {
+      "q": "¿El servicio de cuestionarios cubre términos legales como el DPA o el contrato marco?",
+      "a": "No. No doy asesoría legal ni negocio cláusulas; los acuerdos de tratamiento de datos y las cláusulas del contrato deben ir a su abogado."
+    }
   ]
 }

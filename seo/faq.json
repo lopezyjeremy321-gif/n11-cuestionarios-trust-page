@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does it cost to have a 200-question security questionnaire answered for an enterprise deal?", "a": "Up to 250 questions costs US$500 with a 72-hour turnaround. Up to 100 questions is US$300 in 48 hours, and more than 250 questions or a questionnaire with evidence collection is US$800. These are opening prices."},
+    {"q": "How long does it take to complete a vendor security questionnaire if I'm a startup without SOC 2?", "a": "48 hours up to 100 questions and 72 hours up to 250 and above, plus 48 hours past 400. The clock starts when I have the questionnaire and your documents; a 24-hour rush is available up to 100 questions with policies ready, for 25% more."},
+    {"q": "Can you work with security questionnaires in Excel, PDF or a customer portal export?", "a": "Yes: Excel, CSV, PDF or a portal export. Your file comes back in its original format with approved answers only, plus a library of approved answers for the next questionnaire."},
+    {"q": "Will you submit the answers to my customer or log in to their vendor portal for me?", "a": "No. I don't submit answers to your customer or log in to their portal for you; you approve, edit or reject every answer before it goes out."},
+    {"q": "Does a questionnaire answering service give me a SOC 2 or ISO 27001 report?", "a": "No. I don't audit or attest anything, or issue SOC 2 or ISO 27001 reports, and this is not legal advice. It is for B2B startups that need to answer questionnaires before having SOC 2."},
+    {"q": "How much does a security trust page cost and who publishes it on my domain?", "a": "Trust page setup is US$200 one-time. It lists controls, subprocessors, documents under NDA, roadmap and security contact from the same policies as your answers, and you publish it on your own domain by changing the DNS yourself."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta que me respondan un cuestionario de seguridad de 200 preguntas para una venta enterprise?", "a": "Hasta 250 preguntas cuesta US$500, con plazo de 72 horas. Hasta 100 preguntas son US$300 en 48 horas, y más de 250 preguntas o con recopilación de evidencias US$800. Son precios de apertura."},
+    {"q": "¿Cuánto tarda responder un cuestionario de seguridad de proveedores si mi startup no tiene SOC 2?", "a": "48 horas hasta 100 preguntas y 72 horas hasta 250 y más, con 48 horas extra pasadas las 400. El reloj empieza cuando tengo el cuestionario y sus documentos; hay urgente en 24 horas hasta 100 preguntas con políticas, por un 25 % más."},
+    {"q": "¿Pueden trabajar con cuestionarios de seguridad en Excel, PDF o exportados de un portal del cliente?", "a": "Sí: Excel, CSV, PDF o exportación del portal. Su archivo vuelve en su formato original solo con las respuestas aprobadas, más una biblioteca de respuestas aprobadas para el próximo cuestionario."},
+    {"q": "¿Envían ustedes las respuestas a mi cliente o entran en su portal de proveedores por mí?", "a": "No. No envío las respuestas a su cliente ni entro en su portal por usted; usted aprueba, edita o rechaza cada respuesta antes de que salga."},
+    {"q": "¿Un servicio de respuesta de cuestionarios me da un informe SOC 2 o ISO 27001?", "a": "No. No audito nada ni emito informes SOC 2 o ISO 27001, y no es asesoría legal. Es para startups B2B que necesitan responder cuestionarios antes de tener SOC 2."},
+    {"q": "¿Cuánto cuesta una trust page de seguridad y quién la publica en mi dominio?", "a": "La trust page cuesta US$200 una vez. Muestra controles, subprocesadores, documentos bajo NDA, hoja de ruta y contacto de seguridad a partir de las mismas políticas que sus respuestas, y la publica usted en su dominio cambiando el DNS."}
+  ]
+}

@@ -402,5 +402,813 @@
       "q": "¿El servicio de cuestionarios cubre términos legales como el DPA o el contrato marco?",
       "a": "No. No doy asesoría legal ni negocio cláusulas; los acuerdos de tratamiento de datos y las cláusulas del contrato deben ir a su abogado."
     }
+  ],
+  "/trust-page/": [
+    {
+      "q": "What is a trust page for a B2B startup?",
+      "a": "A public page on your own domain that shows your security controls, subprocessors, documents available under NDA, a roadmap and your security contact, so buyers can check them before or while they send a questionnaire."
+    },
+    {
+      "q": "How much does a trust page setup cost?",
+      "a": "US$200, one-time. It is included in the monthly questionnaire plans, which also keep it up to date."
+    },
+    {
+      "q": "Is a trust page the same as a trust center?",
+      "a": "It is the same idea under another name. Here the header reads 'company trust center' and the page is a static site you host yourself, not a subscription platform."
+    },
+    {
+      "q": "Can a startup without SOC 2 publish a trust page?",
+      "a": "Yes. The page says plainly 'Self-reported controls; this is not an audit report' and shows what is in place, in progress or not yet. You don't need an audit to be honest about your controls."
+    },
+    {
+      "q": "When does a control show 'In place' on the trust page?",
+      "a": "Only when a policy says it is implemented and there is evidence. Otherwise it shows 'In progress' or 'Not yet'."
+    },
+    {
+      "q": "Why show 'Not yet' controls on a public trust page?",
+      "a": "Because honest gaps with a plan build more trust than silence. Buyers ask about those controls anyway, and the roadmap shows when you expect to have them."
+    },
+    {
+      "q": "Which control areas does the trust page cover?",
+      "a": "Access, encryption, infrastructure and monitoring, development, resilience, incidents, people and vendors, privacy, and independent assurance."
+    },
+    {
+      "q": "How does the trust page stay consistent with my questionnaire answers?",
+      "a": "It is generated from the same policies and evidence register used for the answers, so the page and the questionnaire never say different things."
+    },
+    {
+      "q": "What goes in the subprocessors section of a trust page?",
+      "a": "Each subprocessor's name, what it is used for and where it is located, plus the notice you give customers before adding a new one."
+    },
+    {
+      "q": "Which documents can buyers request under NDA from the trust page?",
+      "a": "Your policy set, incident response plan, continuity plan, architecture overview and DPA, plus pentest or audit reports if they exist."
+    },
+    {
+      "q": "How does the 'Request' button for NDA documents work?",
+      "a": "It opens an email to your security contact. There is no form or server behind it, so requests land in your own inbox."
+    },
+    {
+      "q": "What should the roadmap section of a trust page include?",
+      "a": "What is planned and when, for example a pentest, SOC 2 readiness or a disaster recovery test. Only plans you intend to carry out."
+    },
+    {
+      "q": "What is a security.txt file and does the trust page include one?",
+      "a": "It is a small file at /.well-known/security.txt that tells researchers how to report a vulnerability. The trust page includes your security contact and that file."
+    },
+    {
+      "q": "Will the trust page show SOC 2 or ISO 27001 logos?",
+      "a": "Only if you hold them. The page never shows logos of standards or frameworks you don't have, and never says 'compliant' or 'audited' unless a report exists."
+    },
+    {
+      "q": "Do you change my DNS to publish the trust page?",
+      "a": "No. You add the CNAME record yourself, for example trust.yourdomain.com pointing to your host. I never change a client's DNS."
+    },
+    {
+      "q": "Where can I host my trust page for free?",
+      "a": "A host you control such as Vercel, Netlify, Cloudflare Pages or GitHub Pages; their free tiers are enough for a static page like this."
+    },
+    {
+      "q": "Can you upload the trust page to our hosting account for us?",
+      "a": "Only if you invite me into your account. Otherwise I deliver the folder and a short README, and your team publishes it."
+    },
+    {
+      "q": "What exactly do I receive when the trust page is ready?",
+      "a": "A static folder with the HTML and CSS of the page and a short README explaining how to publish it on your domain."
+    },
+    {
+      "q": "Does the trust page use cookies or trackers?",
+      "a": "No. It is static HTML with no trackers and a strict Content-Security-Policy."
+    },
+    {
+      "q": "Why is a static trust page better than one built into my app?",
+      "a": "It has no database, login or scripts to break or attack, loads fast, and can live on its own subdomain without touching your product."
+    },
+    {
+      "q": "What do we check after the trust page goes live?",
+      "a": "That HTTPS works, the page loads without trackers and the NDA request links open an email."
+    },
+    {
+      "q": "Where should the trust page be linked from my website?",
+      "a": "From a 'Security' or 'Trust' link in your website footer, so buyers and their security teams can find it."
+    },
+    {
+      "q": "Do I need a security@ mailbox for the trust page?",
+      "a": "Yes. The trust page points to your security contact, usually security@ on your domain, and you set it up before publishing."
+    },
+    {
+      "q": "Can I see an example trust page before ordering?",
+      "a": "Yes. The page links an example generated from fictitious policies for a fictitious company."
+    },
+    {
+      "q": "What do you need from me to build the trust page?",
+      "a": "Your policies and evidence, the list of subprocessors, the documents you offer under NDA, your roadmap and your security contact."
+    },
+    {
+      "q": "What if we don't have written policies yet?",
+      "a": "The starter policy pack can be adapted first, as drafts you adopt. Controls only show 'In place' once a policy says so and there is evidence."
+    },
+    {
+      "q": "How is the trust page kept up to date after it is published?",
+      "a": "In the monthly plans I update controls, subprocessors and the date when your policies or evidence change, and send the new folder for you to publish."
+    },
+    {
+      "q": "Can you deploy trust page updates through our Git repository?",
+      "a": "Yes, if you invite me to the repository as part of a monthly plan. Otherwise I send the updated folder."
+    },
+    {
+      "q": "Which monthly plans include the trust page?",
+      "a": "Both: Base, US$400 a month, with the answer library and 1 questionnaire of up to 250 questions, and Pro, US$900 a month, with up to 3 questionnaires of any size."
+    },
+    {
+      "q": "Can a trust page reduce the number of security questionnaires we get?",
+      "a": "It can answer many common questions before a questionnaire is sent, but some buyers will still send theirs. It does not replace answering them."
+    },
+    {
+      "q": "Does a trust page replace a SOC 2 report?",
+      "a": "No. It shows self-reported controls. A SOC 2 report is an independent auditor's opinion, which this service does not issue."
+    },
+    {
+      "q": "Will you audit our controls before publishing them on the trust page?",
+      "a": "No. I don't audit or attest controls. The page reflects your policies and evidence and is labeled as self-reported."
+    },
+    {
+      "q": "Who is responsible for what the trust page says?",
+      "a": "Your company. I draft the page from your documents; you approve it and publish it on your domain."
+    },
+    {
+      "q": "Can the trust page be in English and Spanish?",
+      "a": "The template is written in English, since most enterprise buyers read it that way. Ask before ordering if you also need a Spanish version."
+    },
+    {
+      "q": "How do I pay for the trust page setup?",
+      "a": "With the Creem checkout link on the page. Creem is the merchant of record and handles tax and the invoice."
+    },
+    {
+      "q": "Can I order the trust page without a security questionnaire?",
+      "a": "Yes. It is sold separately for US$200, and it can also be added to a questionnaire order."
+    },
+    {
+      "q": "Are our policies and evidence safe while you build the trust page?",
+      "a": "An NDA is available, documents are processed on my own machine, and they are deleted within 30 days with written confirmation."
+    },
+    {
+      "q": "Will you send our documents to an AI service to build the trust page?",
+      "a": "Not without your written consent. Client information is not shared with third parties and is not used to train any AI model."
+    },
+    {
+      "q": "What does 'self-reported controls' mean on a trust page?",
+      "a": "That the company itself states which controls it has, backed by its policies and evidence, without an independent audit."
+    },
+    {
+      "q": "Should the trust page list our cloud provider and where customer data lives?",
+      "a": "Usually yes: the hosting provider is a subprocessor, and its purpose and location go in the subprocessors section."
+    },
+    {
+      "q": "How much notice should we give before adding a new subprocessor?",
+      "a": "That is your decision, often set in your DPA. The trust page states the notice period you choose."
+    },
+    {
+      "q": "What date does the trust page show?",
+      "a": "The 'last updated' date. It changes whenever controls, subprocessors or documents change, so buyers know how current it is."
+    },
+    {
+      "q": "What happens if a control on the trust page stops being true?",
+      "a": "It should change to 'In progress' or 'Not yet' and the date updates. In a monthly plan I make that change when you tell me."
+    },
+    {
+      "q": "Is a trust page useful for a 5-person startup?",
+      "a": "It can be: small teams often get the same security questions from every buyer, and one honest page saves repeating them."
+    },
+    {
+      "q": "Can I edit the trust page myself after delivery?",
+      "a": "Yes. It is plain HTML and CSS in a folder you own, so your team can edit it; keep it consistent with your policies."
+    },
+    {
+      "q": "Does the trust page need a login for buyers to see it?",
+      "a": "No, it is public. Sensitive documents are not posted: buyers request them under NDA by email."
+    },
+    {
+      "q": "Is the trust page legal advice about privacy or contracts?",
+      "a": "No. It is a technical page built from your documents. Nothing here is legal advice."
+    },
+    {
+      "q": "What time zone do you work in for the trust page project?",
+      "a": "The Dominican Republic, UTC-4."
+    },
+    {
+      "q": "Can the trust page link to our pentest report?",
+      "a": "If you have one, it can be listed among the documents available under NDA. If not, a planned pentest can go on the roadmap."
+    },
+    {
+      "q": "What is the difference between a trust page and a privacy policy?",
+      "a": "A privacy policy explains how you handle personal data. A trust page shows your security controls, subprocessors and documents for buyers' security teams."
+    }
+  ],
+  "/es/pagina-de-confianza/": [
+    {
+      "q": "¿Qué es una trust page para una startup B2B?",
+      "a": "Una página pública en su propio dominio que muestra sus controles de seguridad, subprocesadores, documentos disponibles bajo NDA, hoja de ruta y contacto de seguridad, para que los compradores la revisen antes o mientras envían un cuestionario."
+    },
+    {
+      "q": "¿Cuánto cuesta montar una trust page?",
+      "a": "US$200, pago único. Va incluida en los planes mensuales de cuestionarios, que además la mantienen al día."
+    },
+    {
+      "q": "¿Una trust page es lo mismo que un trust center?",
+      "a": "Es la misma idea con otro nombre. Aquí la cabecera dice 'trust center' de la empresa y la página es un sitio estático que aloja usted, no una plataforma de suscripción."
+    },
+    {
+      "q": "¿Puede una startup sin SOC 2 publicar una trust page?",
+      "a": "Sí. La página dice claramente que son controles declarados por la empresa y que no es un informe de auditoría, y muestra qué está implantado, en curso o pendiente. No hace falta una auditoría para ser honesto sobre sus controles."
+    },
+    {
+      "q": "¿Cuándo sale un control como 'In place' en la trust page?",
+      "a": "Solo cuando una política dice que está implantado y hay evidencia. Si no, sale 'In progress' o 'Not yet'."
+    },
+    {
+      "q": "¿Por qué mostrar controles 'Not yet' en una trust page pública?",
+      "a": "Porque los huecos dichos con honestidad y con un plan generan más confianza que el silencio. Los compradores preguntan por esos controles igual, y la hoja de ruta muestra cuándo espera tenerlos."
+    },
+    {
+      "q": "¿Qué áreas de controles cubre la trust page?",
+      "a": "Acceso, cifrado, infraestructura y monitorización, desarrollo, resiliencia, incidentes, personas y proveedores, privacidad y garantía independiente."
+    },
+    {
+      "q": "¿Cómo se mantiene la trust page coherente con mis respuestas a cuestionarios?",
+      "a": "Se genera de las mismas políticas y del mismo registro de evidencias que las respuestas, así que la página y el cuestionario nunca dicen cosas distintas."
+    },
+    {
+      "q": "¿Qué va en la sección de subprocesadores de una trust page?",
+      "a": "El nombre de cada subprocesador, para qué se usa y dónde está, más el aviso que da a sus clientes antes de añadir uno nuevo."
+    },
+    {
+      "q": "¿Qué documentos pueden pedir los compradores bajo NDA desde la trust page?",
+      "a": "Su conjunto de políticas, plan de respuesta a incidentes, plan de continuidad, resumen de arquitectura y DPA, más informes de pentest o auditoría si existen."
+    },
+    {
+      "q": "¿Cómo funciona el botón 'Request' de los documentos bajo NDA?",
+      "a": "Abre un correo a su contacto de seguridad. No hay formulario ni servidor detrás, así que las solicitudes llegan a su propio buzón."
+    },
+    {
+      "q": "¿Qué debería incluir la hoja de ruta de una trust page?",
+      "a": "Lo previsto y cuándo, por ejemplo un pentest, la preparación para SOC 2 o una prueba de recuperación ante desastres. Solo planes que piensa llevar a cabo."
+    },
+    {
+      "q": "¿Qué es un archivo security.txt y lo incluye la trust page?",
+      "a": "Es un archivo pequeño en /.well-known/security.txt que indica a los investigadores cómo reportar una vulnerabilidad. La trust page incluye su contacto de seguridad y ese archivo."
+    },
+    {
+      "q": "¿La trust page mostrará logos de SOC 2 o ISO 27001?",
+      "a": "Solo si los tiene. La página nunca muestra logos de normas o marcos que no tenga, ni dice 'compliant' o 'audited' salvo que exista un informe."
+    },
+    {
+      "q": "¿Usted cambia mi DNS para publicar la trust page?",
+      "a": "No. El registro CNAME lo añade usted, por ejemplo trust.sudominio.com apuntando a su alojamiento. Yo nunca cambio el DNS de un cliente."
+    },
+    {
+      "q": "¿Dónde puedo alojar gratis mi trust page?",
+      "a": "En un alojamiento que controle, como Vercel, Netlify, Cloudflare Pages o GitHub Pages; sus planes gratuitos bastan para una página estática como esta."
+    },
+    {
+      "q": "¿Puede subir la trust page a nuestra cuenta de alojamiento?",
+      "a": "Solo si me invita a su cuenta. Si no, le entrego la carpeta con un README corto y la publica su equipo."
+    },
+    {
+      "q": "¿Qué recibo exactamente cuando la trust page está lista?",
+      "a": "Una carpeta estática con el HTML y el CSS de la página y un README corto que explica cómo publicarla en su dominio."
+    },
+    {
+      "q": "¿La trust page usa cookies o rastreadores?",
+      "a": "No. Es HTML estático, sin rastreadores y con una Content-Security-Policy estricta."
+    },
+    {
+      "q": "¿Por qué una trust page estática es mejor que una dentro de mi aplicación?",
+      "a": "No tiene base de datos, inicio de sesión ni scripts que se rompan o se ataquen, carga rápido y puede vivir en su propio subdominio sin tocar su producto."
+    },
+    {
+      "q": "¿Qué comprobamos cuando la trust page ya está publicada?",
+      "a": "Que HTTPS funciona, que la página carga sin rastreadores y que los enlaces de solicitud bajo NDA abren un correo."
+    },
+    {
+      "q": "¿Desde dónde debería enlazarse la trust page en mi web?",
+      "a": "Desde un enlace 'Seguridad' o 'Trust' en el pie de su web, para que los compradores y sus equipos de seguridad la encuentren."
+    },
+    {
+      "q": "¿Necesito un buzón security@ para la trust page?",
+      "a": "Sí. La trust page apunta a su contacto de seguridad, normalmente security@ en su dominio, y usted lo crea antes de publicarla."
+    },
+    {
+      "q": "¿Puedo ver una trust page de ejemplo antes de contratar?",
+      "a": "Sí. La página enlaza un ejemplo generado con políticas ficticias de una empresa ficticia."
+    },
+    {
+      "q": "¿Qué necesita de mí para hacer la trust page?",
+      "a": "Sus políticas y evidencias, la lista de subprocesadores, los documentos que ofrece bajo NDA, su hoja de ruta y su contacto de seguridad."
+    },
+    {
+      "q": "¿Y si todavía no tenemos políticas escritas?",
+      "a": "Primero se puede adaptar el paquete inicial de políticas, como borradores que usted adopta. Los controles solo salen 'In place' cuando una política lo dice y hay evidencia."
+    },
+    {
+      "q": "¿Cómo se mantiene al día la trust page después de publicarla?",
+      "a": "En los planes mensuales actualizo controles, subprocesadores y la fecha cuando cambian sus políticas o evidencias, y le envío la carpeta nueva para que la publique."
+    },
+    {
+      "q": "¿Puede publicar las actualizaciones de la trust page desde nuestro repositorio Git?",
+      "a": "Sí, si me invita al repositorio dentro de un plan mensual. Si no, le envío la carpeta actualizada."
+    },
+    {
+      "q": "¿Qué planes mensuales incluyen la trust page?",
+      "a": "Los dos: Base, US$400 al mes, con biblioteca de respuestas y 1 cuestionario de hasta 250 preguntas, y Pro, US$900 al mes, con hasta 3 cuestionarios de cualquier tamaño."
+    },
+    {
+      "q": "¿Una trust page puede reducir la cantidad de cuestionarios de seguridad que recibimos?",
+      "a": "Puede responder muchas preguntas comunes antes de que llegue un cuestionario, pero algunos compradores enviarán el suyo igual. No sustituye responderlos."
+    },
+    {
+      "q": "¿Una trust page sustituye un informe SOC 2?",
+      "a": "No. Muestra controles declarados por la empresa. Un informe SOC 2 es la opinión de un auditor independiente, y este servicio no lo emite."
+    },
+    {
+      "q": "¿Va a auditar nuestros controles antes de publicarlos en la trust page?",
+      "a": "No. No audito ni atestiguo controles. La página refleja sus políticas y evidencias y lleva la etiqueta de controles declarados por la empresa."
+    },
+    {
+      "q": "¿Quién responde por lo que dice la trust page?",
+      "a": "Su empresa. Yo preparo la página a partir de sus documentos; usted la aprueba y la publica en su dominio."
+    },
+    {
+      "q": "¿La trust page puede estar en inglés y en español?",
+      "a": "La plantilla está en inglés, porque así la leen la mayoría de los compradores grandes. Pregunte antes de contratar si necesita también una versión en español."
+    },
+    {
+      "q": "¿Cómo pago el montaje de la trust page?",
+      "a": "Con el enlace de pago de Creem de la página. Creem es el comercio registrado y se ocupa de los impuestos y la factura."
+    },
+    {
+      "q": "¿Puedo pedir la trust page sin un cuestionario de seguridad?",
+      "a": "Sí. Se vende por separado a US$200 y también se puede añadir a un pedido de cuestionario."
+    },
+    {
+      "q": "¿Nuestras políticas y evidencias están seguras mientras hace la trust page?",
+      "a": "Hay NDA disponible, los documentos se procesan en mi propia máquina y se borran en 30 días con confirmación por escrito."
+    },
+    {
+      "q": "¿Va a enviar nuestros documentos a un servicio de IA para hacer la trust page?",
+      "a": "No sin su consentimiento por escrito. La información del cliente no se comparte con terceros ni se usa para entrenar ningún modelo de IA."
+    },
+    {
+      "q": "¿Qué significa 'controles declarados por la empresa' en una trust page?",
+      "a": "Que la propia empresa indica qué controles tiene, respaldados por sus políticas y evidencias, sin una auditoría independiente."
+    },
+    {
+      "q": "¿La trust page debería indicar nuestro proveedor de nube y dónde están los datos de los clientes?",
+      "a": "Normalmente sí: el proveedor de alojamiento es un subprocesador, y su finalidad y ubicación van en la sección de subprocesadores."
+    },
+    {
+      "q": "¿Con cuánta antelación deberíamos avisar antes de añadir un subprocesador nuevo?",
+      "a": "Lo decide usted, y a menudo se fija en su DPA. La trust page indica el plazo de aviso que elija."
+    },
+    {
+      "q": "¿Qué fecha muestra la trust page?",
+      "a": "La fecha de 'última actualización'. Cambia cada vez que cambian controles, subprocesadores o documentos, para que los compradores sepan si está al día."
+    },
+    {
+      "q": "¿Qué pasa si un control de la trust page deja de ser cierto?",
+      "a": "Debe pasar a 'In progress' o 'Not yet' y se actualiza la fecha. En un plan mensual hago ese cambio cuando usted me avisa."
+    },
+    {
+      "q": "¿Sirve una trust page para una startup de 5 personas?",
+      "a": "Puede servir: los equipos pequeños suelen recibir las mismas preguntas de seguridad de cada comprador, y una página honesta evita repetirlas."
+    },
+    {
+      "q": "¿Puedo editar yo mismo la trust page después de la entrega?",
+      "a": "Sí. Es HTML y CSS simples en una carpeta que es suya, así que su equipo puede editarla; manténgala coherente con sus políticas."
+    },
+    {
+      "q": "¿Los compradores necesitan iniciar sesión para ver la trust page?",
+      "a": "No, es pública. Los documentos sensibles no se publican: los compradores los piden bajo NDA por correo."
+    },
+    {
+      "q": "¿La trust page es asesoría legal sobre privacidad o contratos?",
+      "a": "No. Es una página técnica hecha con sus documentos. Nada de esto es asesoría legal."
+    },
+    {
+      "q": "¿En qué zona horaria trabaja para el proyecto de la trust page?",
+      "a": "República Dominicana, UTC-4."
+    },
+    {
+      "q": "¿La trust page puede enlazar nuestro informe de pentest?",
+      "a": "Si lo tiene, puede aparecer entre los documentos disponibles bajo NDA. Si no, un pentest previsto puede ir en la hoja de ruta."
+    },
+    {
+      "q": "¿Qué diferencia hay entre una trust page y una política de privacidad?",
+      "a": "La política de privacidad explica cómo trata los datos personales. La trust page muestra sus controles de seguridad, subprocesadores y documentos para los equipos de seguridad de los compradores."
+    }
+  ],
+  "/security-policy-pack/": [
+    {
+      "q": "What is in the starter security policy pack for startups?",
+      "a": "Eight policies: information security, access control, encryption and keys, incident response, business continuity and backups, vendors and subprocessors, secure development, and data protection and retention."
+    },
+    {
+      "q": "How much does it cost to adapt security policy templates to my startup?",
+      "a": "US$300 one-time, or US$150 if you already have some policies."
+    },
+    {
+      "q": "How much time does the policy pack add to a questionnaire order?",
+      "a": "48 hours if you have no policies, 24 hours if you already have some."
+    },
+    {
+      "q": "Are the adapted policies in effect as soon as you deliver them?",
+      "a": "No. They are drafts. Each one only takes effect when your approver approves it and the date is filled in."
+    },
+    {
+      "q": "Why is a policy that describes controls we don't have worse than no policy?",
+      "a": "Because questionnaire answers cite your policies. If a policy says you do something you don't, every answer built on it becomes a false statement to a customer."
+    },
+    {
+      "q": "What do I have to do with each policy draft before adopting it?",
+      "a": "Read it, delete or change every statement that is not true today, choose the honest options where there are two, and have your approver sign off with a date."
+    },
+    {
+      "q": "What blanks do the policy templates have?",
+      "a": "Details such as your company name, the approver, the security owner role, your identity provider, review periods, exception limits and offboarding times."
+    },
+    {
+      "q": "Can I read the policy templates before buying the adaptation?",
+      "a": "Yes. All eight templates are linked from the page, in English."
+    },
+    {
+      "q": "Why are the policy templates written in English?",
+      "a": "Because most enterprise security questionnaires are in English, and the answers cite the policies in the same language."
+    },
+    {
+      "q": "What does the information security policy cover?",
+      "a": "Purpose and scope, roles, yearly policy review, risk assessment, exceptions, asset inventory and data classification, acceptable use and whether you hold an independent attestation."
+    },
+    {
+      "q": "What does the access control policy say about MFA and SSO?",
+      "a": "It states that employees sign in through your identity provider with single sign-on and that MFA is enforced for email, code and cloud consoles. If that is not true everywhere yet, you write where it is and when it will be."
+    },
+    {
+      "q": "Does the access control policy cover employee offboarding?",
+      "a": "Yes. Accounts are created after a signed contract and access is removed within a number of hours you set, following a checklist."
+    },
+    {
+      "q": "What are access reviews and how often does the policy require them?",
+      "a": "A periodic check of all accounts and permissions to remove access nobody needs, recorded each time. You set the period in the policy."
+    },
+    {
+      "q": "Why does a startup need a written incident response plan?",
+      "a": "Questionnaires almost always ask for one, and when something goes wrong the team needs to know who decides and who tells customers. The pack includes an incident response plan template."
+    },
+    {
+      "q": "Is the business continuity and backup policy only about backups?",
+      "a": "It covers backups and continuity: how you keep the service running or bring it back after an outage. You fill in what you actually do today."
+    },
+    {
+      "q": "Why does a small startup need a vendor management policy?",
+      "a": "Buyers ask how you choose and review the services that handle their data. The vendors and subprocessors policy gives you a written answer."
+    },
+    {
+      "q": "What does the secure development policy cover?",
+      "a": "How code is written, reviewed and released safely. Like every template, you keep only what your team really does."
+    },
+    {
+      "q": "Does the pack include a data retention policy?",
+      "a": "Yes, the data protection and retention policy, which covers how customer data is protected and how long it is kept."
+    },
+    {
+      "q": "Is the encryption policy enough to answer questions about data at rest and in transit?",
+      "a": "It gives the questionnaire something to cite, as long as it describes what you really have in place. Answers marked Yes still need evidence."
+    },
+    {
+      "q": "What should I choose in the 'independent assurance' section if we don't have SOC 2?",
+      "a": "The option saying you do not currently hold an independent attestation such as SOC 2 or ISO/IEC 27001, and delete the other one."
+    },
+    {
+      "q": "Are these policy templates enough to pass a SOC 2 audit?",
+      "a": "No promise of that. They are starter drafts for your stage; a SOC 2 audit also looks at evidence over time and is done by an independent auditor."
+    },
+    {
+      "q": "Can I use the adapted policies on our trust page?",
+      "a": "Yes. The trust page is generated from the same policies and evidence, and the policy set can be offered there as a document under NDA."
+    },
+    {
+      "q": "Who should approve our security policies?",
+      "a": "Someone with authority to accept risk for the company, usually a founder or the CTO. The template names an approver and a separate security owner role."
+    },
+    {
+      "q": "How often should startup security policies be reviewed?",
+      "a": "The information security policy template says at least once a year and after major changes, with employees acknowledging them when hired and after each review."
+    },
+    {
+      "q": "Do I get the policies as editable files?",
+      "a": "Yes. The templates are Markdown text files, easy to edit or paste into your document tool."
+    },
+    {
+      "q": "What if we already have some policies of our own?",
+      "a": "Then the adaptation costs US$150 and adds 24 hours instead of 48. Your existing policies are used, and the templates fill the gaps."
+    },
+    {
+      "q": "Can I buy the policy pack without a security questionnaire?",
+      "a": "Yes. It is sold separately through Creem, and it can also be added to a questionnaire order."
+    },
+    {
+      "q": "How do I pay for the policy pack adaptation?",
+      "a": "With the Creem checkout link on the page. Creem is the merchant of record and issues the invoice."
+    },
+    {
+      "q": "Is the policy pack legal advice?",
+      "a": "No. The templates say so themselves: they are drafts by Jeiperd Solutions and not legal advice. Have a lawyer review anything with legal effect."
+    },
+    {
+      "q": "Can I write that we do something we plan to do next quarter?",
+      "a": "Not as if it were done. Write it as planned with a date. An honest Partial or Planned is better than a Yes you can't prove."
+    },
+    {
+      "q": "Who owns the adapted policies after delivery?",
+      "a": "Your company, once paid in full. The original templates and methods stay with Jeiperd Solutions."
+    },
+    {
+      "q": "What information do you need from us to adapt the policies?",
+      "a": "Your company name, who approves, who owns security, your identity provider, your cloud provider and where customer data lives, and how you handle access, backups and vendors today."
+    },
+    {
+      "q": "Are our internal details safe when you adapt the policies?",
+      "a": "An NDA is available, documents are processed on my own machine and deleted within 30 days with written confirmation."
+    },
+    {
+      "q": "Do you use our policies to train AI models?",
+      "a": "No. Client information is used only for the agreed work, is not shared with third parties and is not used to train any AI model."
+    },
+    {
+      "q": "What is a policy exception and how do the templates handle it?",
+      "a": "A documented case where a rule can't be followed for a while. The template requires it in writing, justified, time-limited and approved by the security owner."
+    },
+    {
+      "q": "How do policies help when answering a security questionnaire?",
+      "a": "Each answer can cite the document and section it relies on. Buyers trust cited answers more, and your team stops answering from memory."
+    },
+    {
+      "q": "Do the policies need evidence too?",
+      "a": "For a Yes answer, yes. A policy says what you do; evidence such as a screenshot or a record shows you do it."
+    },
+    {
+      "q": "What is data classification in the information security policy?",
+      "a": "Sorting data into levels so each gets the right protection. The template uses Public, Internal, Confidential and Customer Data."
+    },
+    {
+      "q": "Do the templates ask for a risk register?",
+      "a": "Yes. The information security policy says risks are recorded in a register with owner, likelihood, impact and treatment decision, reviewed yearly and after big changes."
+    },
+    {
+      "q": "Is the policy pack useful for a company of 5 to 30 people?",
+      "a": "That is who it is written for: B2B startups that sell to large companies before having SOC 2."
+    },
+    {
+      "q": "Can the policies be kept up to date after adoption?",
+      "a": "You own them and update them yourself. In a monthly plan, changes in policies are reflected in the answer library and the trust page."
+    },
+    {
+      "q": "Can you add a policy that is not in the 8-template pack?",
+      "a": "The pack is the eight listed policies. Anything else should be agreed in writing before ordering."
+    },
+    {
+      "q": "Do the templates include a DPA?",
+      "a": "No. A DPA is a legal agreement; the pack covers internal security policies. Legal terms like the DPA are outside this service."
+    },
+    {
+      "q": "What happens if we never approve the drafts?",
+      "a": "Then they are not policies yet and should not be cited as if they were. Nothing is presented as in place until you approve it."
+    },
+    {
+      "q": "Why does each policy show an owner, a version and a date?",
+      "a": "So anyone reading it knows who is responsible, which version is current and when it was approved. Auditors and buyers often ask for that."
+    },
+    {
+      "q": "Will these policies say we comply with GDPR or another law?",
+      "a": "No. The templates describe security practices; I don't promise compliance with any law, and they are not legal advice."
+    },
+    {
+      "q": "What time zone do you work in for the policy adaptation?",
+      "a": "The Dominican Republic, UTC-4."
+    },
+    {
+      "q": "Should employees sign the security policies?",
+      "a": "The information security template says employees acknowledge the policies when hired and after each review."
+    },
+    {
+      "q": "Can the policy pack be adapted for a non-SaaS business?",
+      "a": "The templates are written for B2B startups with cloud systems and customer data. For a different kind of business, ask before ordering."
+    },
+    {
+      "q": "Can the policy pack be my first step before a SOC 2 project?",
+      "a": "It can be a starting point: written policies are one of the first things a SOC 2 readiness effort looks for. The audit itself is done by an independent auditor, not by this service."
+    }
+  ],
+  "/es/paquete-politicas-seguridad/": [
+    {
+      "q": "¿Qué trae el paquete inicial de políticas de seguridad para startups?",
+      "a": "Ocho políticas: seguridad de la información, control de acceso, cifrado y claves, respuesta a incidentes, continuidad del negocio y copias, proveedores y subprocesadores, desarrollo seguro, y protección y conservación de datos."
+    },
+    {
+      "q": "¿Cuánto cuesta adaptar plantillas de políticas de seguridad a mi startup?",
+      "a": "US$300, pago único, o US$150 si ya tiene algunas políticas."
+    },
+    {
+      "q": "¿Cuánto tiempo suma el paquete de políticas a un pedido de cuestionario?",
+      "a": "48 horas si no tiene políticas y 24 horas si ya tiene algunas."
+    },
+    {
+      "q": "¿Las políticas adaptadas entran en vigor en cuanto las entrega?",
+      "a": "No. Son borradores. Cada una entra en vigor solo cuando su responsable la aprueba y se pone la fecha."
+    },
+    {
+      "q": "¿Por qué una política que describe controles que no tenemos es peor que no tenerla?",
+      "a": "Porque las respuestas a los cuestionarios citan sus políticas. Si una política dice que hace algo que no hace, cada respuesta basada en ella se convierte en una afirmación falsa ante un cliente."
+    },
+    {
+      "q": "¿Qué tengo que hacer con cada borrador antes de adoptarlo?",
+      "a": "Leerlo, borrar o cambiar toda afirmación que hoy no sea cierta, elegir la opción honesta donde haya dos y que su responsable lo apruebe con fecha."
+    },
+    {
+      "q": "¿Qué huecos tienen las plantillas de políticas?",
+      "a": "Datos como el nombre de su empresa, quién aprueba, el cargo responsable de seguridad, su proveedor de identidad, los periodos de revisión, el límite de excepciones y los plazos de baja de accesos."
+    },
+    {
+      "q": "¿Puedo leer las plantillas antes de pagar la adaptación?",
+      "a": "Sí. Las ocho plantillas están enlazadas en la página, en inglés."
+    },
+    {
+      "q": "¿Por qué las plantillas de políticas están en inglés?",
+      "a": "Porque la mayoría de los cuestionarios de seguridad de empresas grandes están en inglés, y las respuestas citan las políticas en el mismo idioma."
+    },
+    {
+      "q": "¿Qué cubre la política de seguridad de la información?",
+      "a": "Objetivo y alcance, roles, revisión anual de políticas, evaluación de riesgos, excepciones, inventario de activos y clasificación de datos, uso aceptable y si tiene una atestación independiente."
+    },
+    {
+      "q": "¿Qué dice la política de control de acceso sobre MFA y SSO?",
+      "a": "Dice que el personal entra por su proveedor de identidad con inicio de sesión único y que el MFA es obligatorio en correo, código y consolas de nube. Si aún no es así en todo, usted escribe dónde sí y para cuándo."
+    },
+    {
+      "q": "¿La política de control de acceso cubre la salida de empleados?",
+      "a": "Sí. Las cuentas se crean después de un contrato firmado y el acceso se retira en el número de horas que usted fije, siguiendo una lista."
+    },
+    {
+      "q": "¿Qué son las revisiones de acceso y cada cuánto las exige la política?",
+      "a": "Una comprobación periódica de todas las cuentas y permisos para quitar los accesos que nadie necesita, que queda registrada cada vez. El periodo lo fija usted en la política."
+    },
+    {
+      "q": "¿Por qué una startup necesita un plan de respuesta a incidentes por escrito?",
+      "a": "Los cuestionarios casi siempre lo piden, y cuando algo sale mal el equipo tiene que saber quién decide y quién avisa a los clientes. El paquete incluye una plantilla de plan de respuesta a incidentes."
+    },
+    {
+      "q": "¿La política de continuidad del negocio y copias trata solo de copias de seguridad?",
+      "a": "Cubre las copias y la continuidad: cómo mantiene el servicio o lo recupera tras una caída. Usted rellena lo que hace hoy."
+    },
+    {
+      "q": "¿Por qué una startup pequeña necesita una política de gestión de proveedores?",
+      "a": "Los compradores preguntan cómo elige y revisa los servicios que manejan sus datos. La política de proveedores y subprocesadores le da una respuesta por escrito."
+    },
+    {
+      "q": "¿Qué cubre la política de desarrollo seguro?",
+      "a": "Cómo se escribe, revisa y publica el código de forma segura. Como en todas las plantillas, usted deja solo lo que su equipo hace."
+    },
+    {
+      "q": "¿El paquete incluye una política de conservación de datos?",
+      "a": "Sí, la política de protección y conservación de datos, que cubre cómo se protegen los datos de clientes y cuánto tiempo se guardan."
+    },
+    {
+      "q": "¿La política de cifrado basta para responder preguntas sobre datos en reposo y en tránsito?",
+      "a": "Da algo que citar en el cuestionario, siempre que describa lo que tiene implantado. Las respuestas con Yes siguen necesitando evidencia."
+    },
+    {
+      "q": "¿Qué elijo en la sección de 'garantía independiente' si no tenemos SOC 2?",
+      "a": "La opción que dice que hoy no tiene una atestación independiente como SOC 2 o ISO/IEC 27001, y borra la otra."
+    },
+    {
+      "q": "¿Estas plantillas bastan para pasar una auditoría SOC 2?",
+      "a": "No se promete eso. Son borradores iniciales para su etapa; una auditoría SOC 2 también revisa evidencias a lo largo del tiempo y la hace un auditor independiente."
+    },
+    {
+      "q": "¿Puedo usar las políticas adaptadas en nuestra trust page?",
+      "a": "Sí. La trust page se genera de las mismas políticas y evidencias, y el conjunto de políticas puede ofrecerse allí como documento bajo NDA."
+    },
+    {
+      "q": "¿Quién debería aprobar nuestras políticas de seguridad?",
+      "a": "Alguien con autoridad para aceptar riesgos en nombre de la empresa, normalmente un fundador o el CTO. La plantilla nombra a quien aprueba y un cargo responsable de seguridad aparte."
+    },
+    {
+      "q": "¿Cada cuánto deberían revisarse las políticas de seguridad de una startup?",
+      "a": "La plantilla de seguridad de la información dice al menos una vez al año y tras cambios grandes, y que el personal las acepte al entrar y después de cada revisión."
+    },
+    {
+      "q": "¿Recibo las políticas en archivos editables?",
+      "a": "Sí. Las plantillas son archivos de texto en Markdown, fáciles de editar o de pegar en su herramienta de documentos."
+    },
+    {
+      "q": "¿Y si ya tenemos algunas políticas propias?",
+      "a": "Entonces la adaptación cuesta US$150 y suma 24 horas en lugar de 48. Se usan sus políticas actuales y las plantillas cubren los huecos."
+    },
+    {
+      "q": "¿Puedo comprar el paquete de políticas sin un cuestionario de seguridad?",
+      "a": "Sí. Se vende por separado a través de Creem y también se puede añadir a un pedido de cuestionario."
+    },
+    {
+      "q": "¿Cómo pago la adaptación del paquete de políticas?",
+      "a": "Con el enlace de pago de Creem de la página. Creem es el comercio registrado y emite la factura."
+    },
+    {
+      "q": "¿El paquete de políticas es asesoría legal?",
+      "a": "No. Las propias plantillas lo dicen: son borradores de Jeiperd Solutions y no asesoría legal. Lo que tenga efecto legal, que lo revise un abogado."
+    },
+    {
+      "q": "¿Puedo escribir que hacemos algo que pensamos hacer el próximo trimestre?",
+      "a": "No como si ya estuviera hecho. Escríbalo como previsto y con fecha. Un Partial o Planned honesto vale más que un Yes que no puede demostrar."
+    },
+    {
+      "q": "¿De quién son las políticas adaptadas después de la entrega?",
+      "a": "De su empresa, una vez pagadas por completo. Las plantillas originales y los métodos siguen siendo de Jeiperd Solutions."
+    },
+    {
+      "q": "¿Qué información necesita de nosotros para adaptar las políticas?",
+      "a": "El nombre de su empresa, quién aprueba, quién lleva la seguridad, su proveedor de identidad, su proveedor de nube y dónde están los datos de clientes, y cómo maneja hoy accesos, copias y proveedores."
+    },
+    {
+      "q": "¿Nuestros datos internos están seguros mientras adapta las políticas?",
+      "a": "Hay NDA disponible, los documentos se procesan en mi propia máquina y se borran en 30 días con confirmación por escrito."
+    },
+    {
+      "q": "¿Usa nuestras políticas para entrenar modelos de IA?",
+      "a": "No. La información del cliente se usa solo para el trabajo acordado, no se comparte con terceros ni se usa para entrenar ningún modelo de IA."
+    },
+    {
+      "q": "¿Qué es una excepción a una política y cómo la tratan las plantillas?",
+      "a": "Un caso documentado en que una regla no se puede cumplir durante un tiempo. La plantilla la exige por escrito, justificada, con plazo y aprobada por el responsable de seguridad."
+    },
+    {
+      "q": "¿Cómo ayudan las políticas al responder un cuestionario de seguridad?",
+      "a": "Cada respuesta puede citar el documento y la sección en que se apoya. Los compradores confían más en respuestas citadas y su equipo deja de responder de memoria."
+    },
+    {
+      "q": "¿Las políticas también necesitan evidencia?",
+      "a": "Para una respuesta Yes, sí. La política dice lo que hace; la evidencia, como una captura o un registro, muestra que lo hace."
+    },
+    {
+      "q": "¿Qué es la clasificación de datos en la política de seguridad de la información?",
+      "a": "Ordenar los datos por niveles para dar a cada uno la protección adecuada. La plantilla usa Public, Internal, Confidential y Customer Data."
+    },
+    {
+      "q": "¿Las plantillas piden un registro de riesgos?",
+      "a": "Sí. La política de seguridad de la información dice que los riesgos se anotan en un registro con responsable, probabilidad, impacto y decisión de tratamiento, revisado cada año y tras cambios grandes."
+    },
+    {
+      "q": "¿Sirve el paquete de políticas para una empresa de 5 a 30 personas?",
+      "a": "Para ellas está pensado: startups B2B que venden a empresas grandes antes de tener SOC 2."
+    },
+    {
+      "q": "¿Se pueden mantener al día las políticas después de adoptarlas?",
+      "a": "Son suyas y las actualiza usted. En un plan mensual, los cambios en las políticas se reflejan en la biblioteca de respuestas y en la trust page."
+    },
+    {
+      "q": "¿Puede añadir una política que no está en el paquete de 8 plantillas?",
+      "a": "El paquete son las ocho políticas de la lista. Cualquier otra cosa se acuerda por escrito antes de contratar."
+    },
+    {
+      "q": "¿Las plantillas incluyen un DPA?",
+      "a": "No. Un DPA es un contrato legal; el paquete cubre políticas internas de seguridad. Los términos legales como el DPA quedan fuera de este servicio."
+    },
+    {
+      "q": "¿Qué pasa si nunca aprobamos los borradores?",
+      "a": "Entonces todavía no son políticas y no deberían citarse como si lo fueran. Nada se presenta como vigente hasta que usted lo aprueba."
+    },
+    {
+      "q": "¿Por qué cada política muestra responsable, versión y fecha?",
+      "a": "Para que quien la lea sepa quién responde, qué versión vale y cuándo se aprobó. Auditores y compradores suelen pedirlo."
+    },
+    {
+      "q": "¿Estas políticas dirán que cumplimos el RGPD u otra ley?",
+      "a": "No. Las plantillas describen prácticas de seguridad; no prometo cumplimiento de ninguna ley y no son asesoría legal."
+    },
+    {
+      "q": "¿En qué zona horaria trabaja para la adaptación de políticas?",
+      "a": "República Dominicana, UTC-4."
+    },
+    {
+      "q": "¿Los empleados deberían firmar las políticas de seguridad?",
+      "a": "La plantilla de seguridad de la información dice que el personal las acepta al entrar y después de cada revisión."
+    },
+    {
+      "q": "¿El paquete de políticas se puede adaptar a un negocio que no es SaaS?",
+      "a": "Las plantillas están escritas para startups B2B con sistemas en la nube y datos de clientes. Si su negocio es distinto, pregunte antes de contratar."
+    },
+    {
+      "q": "¿El paquete de políticas puede ser mi primer paso antes de un proyecto SOC 2?",
+      "a": "Puede ser un punto de partida: las políticas escritas son de lo primero que se revisa al prepararse para SOC 2. La auditoría la hace un auditor independiente, no este servicio."
+    }
   ]
 }

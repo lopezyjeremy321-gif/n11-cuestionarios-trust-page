@@ -4,15 +4,27 @@
   "/es/cuestionarios-seguridad/ light": [],
   "/ light": [],
   "/es/ light": [],
+  "/trust-page/ light": [],
+  "/es/pagina-de-confianza/ light": [],
+  "/security-policy-pack/ light": [],
+  "/es/paquete-politicas-seguridad/ light": [],
   "/security-questionnaires/ dark": [],
   "/es/cuestionarios-seguridad/ dark": [],
   "/ dark": [],
-  "/es/ dark": []
+  "/es/ dark": [],
+  "/trust-page/ dark": [],
+  "/es/pagina-de-confianza/ dark": [],
+  "/security-policy-pack/ dark": [],
+  "/es/paquete-politicas-seguridad/ dark": []
  },
  "movil /security-questionnaires/": true,
  "movil /es/cuestionarios-seguridad/": true,
  "movil /": true,
  "movil /es/": true,
+ "movil /trust-page/": true,
+ "movil /es/pagina-de-confianza/": true,
+ "movil /security-policy-pack/": true,
+ "movil /es/paquete-politicas-seguridad/": true,
  "estimador": {
   "inicial": {
    "nivel": "Hasta 250 preguntas",
@@ -136,6 +148,8 @@
   "/docs/politicas/01-information-security-policy.md": true,
   "/docs/politicas/08-data-protection-retention-policy.md": true
  },
- "errores_js": [],
+ "errores_js": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ],
  "axe_total": 0
 }

@@ -1,18 +1,34 @@
 {
   "/security-questionnaires/": {
-    "title": "Security questionnaire answers for startups before SOC 2",
-    "description": "Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups selling to enterprise without SOC 2. From US$300."
+    "title": "Security questionnaire answers for startups | Jeiperd",
+    "description": "Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups without SOC 2. From US$300. Book a 15-min call."
   },
   "/": {
-    "title": "Security questionnaire answers for startups before SOC 2",
-    "description": "Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups selling to enterprise without SOC 2. From US$300."
+    "title": "Security questionnaire answers for startups | Jeiperd",
+    "description": "Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups without SOC 2. From US$300. Book a 15-min call."
   },
   "/es/cuestionarios-seguridad/": {
-    "title": "Respuestas a cuestionarios de seguridad sin tener SOC 2",
-    "description": "Respuestas citadas de sus propias políticas, aprobadas por usted y de vuelta en 48–72 horas. Para startups B2B que venden a empresas grandes. Desde US$300."
+    "title": "Cuestionarios de seguridad para startups | Jeiperd",
+    "description": "Respuestas citadas de sus propias políticas, aprobadas por usted, en 48–72 horas. Para startups B2B sin SOC 2. Desde US$300. Agende 15 minutos."
   },
   "/es/": {
-    "title": "Respuestas a cuestionarios de seguridad sin tener SOC 2",
-    "description": "Respuestas citadas de sus propias políticas, aprobadas por usted y de vuelta en 48–72 horas. Para startups B2B que venden a empresas grandes. Desde US$300."
+    "title": "Cuestionarios de seguridad para startups | Jeiperd",
+    "description": "Respuestas citadas de sus propias políticas, aprobadas por usted, en 48–72 horas. Para startups B2B sin SOC 2. Desde US$300. Agende 15 minutos."
+  },
+  "/trust-page/": {
+    "title": "Trust page setup for startups | Jeiperd",
+    "description": "A static trust page built from your own policies: controls, subprocessors, NDA documents and roadmap, on your domain. US$200 one-time. Book a 15-min call."
+  },
+  "/es/pagina-de-confianza/": {
+    "title": "Trust page para startups | Jeiperd",
+    "description": "Trust page estática hecha con sus propias políticas: controles, subprocesadores, documentos bajo NDA y hoja de ruta, en su dominio. US$200. Agende 15 min."
+  },
+  "/security-policy-pack/": {
+    "title": "Security policy templates for startups | Jeiperd",
+    "description": "Eight starter security policies adapted to your company as drafts to adopt: access, encryption, incidents, vendors and more. US$300. Book a 15-min call."
+  },
+  "/es/paquete-politicas-seguridad/": {
+    "title": "Políticas de seguridad para startups | Jeiperd",
+    "description": "Ocho políticas de seguridad iniciales adaptadas a su empresa como borradores: acceso, cifrado, incidentes, proveedores y más. US$300. Agende 15 minutos."
   }
 }

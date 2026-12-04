@@ -30,3 +30,8 @@
 | Questionnaire plan · Base | US$400/mes | https://www.creem.io/payment/prod_rw7po1yBGpbeUDUDObu2V |
 | Questionnaire plan · Pro | US$900/mes | https://www.creem.io/payment/prod_34jA1ZU7FTlSb1nnUNNGFp |
 
+
+## 2026-12-04 · Páginas por producto
+
+- Nuevas páginas `/trust-page/` (`/es/pagina-de-confianza/`) y `/security-policy-pack/` (`/es/paquete-politicas-seguridad/`), con precio y enlace de Creem de `negocio/creem-links.json`; 50 preguntas frecuentes por idioma y página.
+- Un solo botón principal por página (compras y configurador en `cta sec`). Se quitan la etiqueta de cabecera, los bordes laterales de color y «certifying» del texto. H1 con el servicio y para quién.

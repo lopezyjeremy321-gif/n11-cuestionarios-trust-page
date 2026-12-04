@@ -1,10 +1,14 @@
-# Security questionnaire answers for startups before SOC 2
+# Security questionnaire answers for startups
 
-> Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups selling to enterprise without SOC 2. From US$300.
+> Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups without SOC 2. From US$300. Book a 15-min call.
 
 ## Pages
-- [Security questionnaire answers for startups before SOC 2](https://n11-cuestionarios-trust-page.vercel.app/security-questionnaires/): Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups selling to enterprise without SOC 2. From US$300.
-- [Respuestas a cuestionarios de seguridad sin tener SOC 2](https://n11-cuestionarios-trust-page.vercel.app/es/cuestionarios-seguridad/): Respuestas citadas de sus propias políticas, aprobadas por usted y de vuelta en 48–72 horas. Para startups B2B que venden a empresas grandes. Desde US$300.
+- [Security questionnaire answers for startups | Jeiperd](https://n11-cuestionarios-trust-page.vercel.app/security-questionnaires/): Cited answers drafted from your own policies, approved by you, back in 48–72 hours. For B2B startups without SOC 2. From US$300. Book a 15-min call.
+- [Cuestionarios de seguridad para startups | Jeiperd](https://n11-cuestionarios-trust-page.vercel.app/es/cuestionarios-seguridad/): Respuestas citadas de sus propias políticas, aprobadas por usted, en 48–72 horas. Para startups B2B sin SOC 2. Desde US$300. Agende 15 minutos.
+- [Trust page para startups | Jeiperd](https://n11-cuestionarios-trust-page.vercel.app/es/pagina-de-confianza/): Trust page estática hecha con sus propias políticas: controles, subprocesadores, documentos bajo NDA y hoja de ruta, en su dominio. US$200. Agende 15 min.
+- [Políticas de seguridad para startups | Jeiperd](https://n11-cuestionarios-trust-page.vercel.app/es/paquete-politicas-seguridad/): Ocho políticas de seguridad iniciales adaptadas a su empresa como borradores: acceso, cifrado, incidentes, proveedores y más. US$300. Agende 15 minutos.
+- [Security policy templates for startups | Jeiperd](https://n11-cuestionarios-trust-page.vercel.app/security-policy-pack/): Eight starter security policies adapted to your company as drafts to adopt: access, encryption, incidents, vendors and more. US$300. Book a 15-min call.
+- [Trust page setup for startups | Jeiperd](https://n11-cuestionarios-trust-page.vercel.app/trust-page/): A static trust page built from your own policies: controls, subprocessors, NDA documents and roadmap, on your domain. US$200 one-time. Book a 15-min call.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/

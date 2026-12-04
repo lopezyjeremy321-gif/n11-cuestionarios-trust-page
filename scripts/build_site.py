@@ -40,16 +40,16 @@ T = {
     "en": {"path": "/security-questionnaires/", "other": "/es/cuestionarios-seguridad/", "ol": "Español",
            "title": "Security questionnaire answers + trust page for startups before SOC 2",
            "desc": "An enterprise customer sent you a 100–300 question security questionnaire and you don't have SOC 2 yet. Cited answers from your own policies, your approval on every answer, your file back in 48–72 hours. From US$300.",
-           "skip": "Skip to content", "tag": "N11 · Security questionnaires", "reg": "Real output from the PP12 assistant · fictitious company",
-           "h1": "Your enterprise deal is waiting on a 200-question security questionnaire. Get it back in 72 hours, with every answer backed by your own documents.",
-           "hero": "For B2B startups of 5–30 people that sell to large companies before having SOC 2. I draft each answer from your policies and evidence, cite the source, flag what only you can decide, and you approve every answer before it goes out.",
+           "skip": "Skip to content", "tag": "Jeremy López · Jeiperd Solutions",
+           "h1": "Security questionnaire answers for startups before SOC 2",
+           "hero": "Your enterprise deal is waiting on a 100–300 question security questionnaire? This is for B2B startups of 5–30 people that sell to large companies before having SOC 2. I draft each answer from your policies and evidence, cite the source, flag what only you can decide, and you approve every answer before it goes out.",
            "cta": "Estimate your questionnaire", "cta2": "Book 15 minutes",
            "hoja": {"cap": "Five rows from the 150-question demo, exactly as the assistant proposed them. The last “Yes” is wrong, and was flagged: that is why you approve every answer.",
                     "cols": ["#", "Question", "Response", "Source", "Before approval"], "dueno": "—", "estado": {"ok": "ready for your approval", "rev": "flagged: check with owner", "owner": "requires owner input"},
                     "sello": "Nothing ships without owner approval"},
            "prob_h": "Why this exists", "prob": ["SOC 2 costs US$25k or more in the first year (platform US$7.5k–30k plus auditor US$15k–50k, according to vendors such as Drata). Many startups need to close the deal first.",
                                                    "Meanwhile the questionnaire still arrives: 100–300 questions, a deadline, and a founder answering at midnight.",
-                                                   "The real risk is not a slow answer. It is answering “Yes” to a control you don't have: that becomes a contract problem later."],
+                                                   "The bigger risk is not a slow answer. It is answering “Yes” to a control you don't have: that becomes a contract problem later."],
            "prob_src": "Source (vendor)", "proof_h": "Measured on 200 questions",
            "proof": [(pct(C["propuestas_con_cita_correcta_pct"], False), "of proposed answers cite the right policy paragraph"), (pct(C["cobertura_pct"], False), "of questions get a proposal with a citation"),
                      (pct(C["a_revision_humana_pct"], False), "are flagged for the owner to check"), (str(C["yes_sin_evidencia"]), "“Yes” answers without evidence")],
@@ -79,8 +79,8 @@ T = {
                    "estimado": "Estimate", "asunto": "Security questionnaire request"},
            "cfg_btn": "Email me this request",
            "trust_h": "Trust page", "trust_p": "A public page that answers half of the questionnaire before it is sent: controls, subprocessors, documents available under NDA, roadmap and security contact. Generated from the same policies as your answers, so they never contradict each other. A control shows “In place” only with evidence. You publish it on your own domain (you change the DNS, not me).",
-           "trust_l": "Example trust page (fictitious company)",
-           "no_h": "What I don't do", "no": ["Invent controls: no document, no “Yes”", "Audit, attest or certify anything, or issue SOC 2 or ISO 27001 reports", "Submit answers to your customer or log in to their portal for you",
+           "trust_l": "Example trust page (fictitious company)", "trust_mas": "Trust page setup: what you get and how it is published", "pol_mas": "Starter policy pack: how the adaptation works",
+           "no_h": "What I don't do", "no": ["Invent controls: no document, no “Yes”", "Audit or attest anything, or issue SOC 2 or ISO 27001 reports", "Submit answers to your customer or log in to their portal for you",
                                              "Send your documents to third-party AI services without your written consent", "Give legal advice"],
            "docs_h": "Templates and documents", "pols_h": "Starter policy pack (drafts to adopt, EN)",
            "faq_h": "Questions", "faq": [("Isn't this what Vanta or Drata do?", "They answer questionnaires for their own customers, as part of a SOC 2 platform that costs thousands per year. This is for the stage before that, or for companies that need the answers now."),
@@ -91,16 +91,16 @@ T = {
     "es": {"path": "/es/cuestionarios-seguridad/", "other": "/security-questionnaires/", "ol": "English",
            "title": "Respuesta a cuestionarios de seguridad + trust page para startups antes de SOC 2",
            "desc": "Un cliente enterprise le mandó un cuestionario de seguridad de 100–300 preguntas y todavía no tiene SOC 2. Respuestas citadas de sus propias políticas, su aprobación en cada una y su archivo de vuelta en 48–72 horas. Desde US$300.",
-           "skip": "Saltar al contenido", "tag": "N11 · Cuestionarios de seguridad", "reg": "Salida real del asistente PP12 · empresa ficticia",
-           "h1": "Su venta enterprise espera un cuestionario de seguridad de 200 preguntas. Téngalo en 72 horas, con cada respuesta respaldada por sus propios documentos.",
-           "hero": "Para startups B2B de 5–30 personas que venden a empresas grandes antes de tener SOC 2. Redacto cada respuesta a partir de sus políticas y evidencias, cito la fuente, marco lo que solo usted puede decidir, y usted aprueba cada respuesta antes de que salga.",
+           "skip": "Saltar al contenido", "tag": "Jeremy López · Jeiperd Solutions",
+           "h1": "Respuestas a cuestionarios de seguridad para startups sin SOC 2",
+           "hero": "¿Su venta enterprise espera un cuestionario de seguridad de 100–300 preguntas? Esto es para startups B2B de 5–30 personas que venden a empresas grandes antes de tener SOC 2. Redacto cada respuesta a partir de sus políticas y evidencias, cito la fuente, marco lo que solo usted puede decidir, y usted aprueba cada respuesta antes de que salga.",
            "cta": "Calcule su cuestionario", "cta2": "Agenda 15 minutos",
            "hoja": {"cap": "Cinco filas de la demo de 150 preguntas, tal como las propuso el asistente (en inglés, como las pide el cliente). El último «Yes» está mal y quedó marcado: por eso usted aprueba cada respuesta.",
                     "cols": ["#", "Pregunta", "Respuesta", "Fuente", "Antes de aprobar"], "dueno": "—", "estado": {"ok": "lista para su aprobación", "rev": "marcada: revisar con el dueño", "owner": "necesita al dueño"},
                     "sello": "Nada sale sin la aprobación del dueño"},
            "prob_h": "Por qué existe", "prob": ["SOC 2 cuesta US$25k o más el primer año (plataforma US$7,5k–30k más auditor US$15k–50k, según proveedores como Drata). Muchas startups necesitan cerrar la venta antes.",
                                                   "Mientras tanto el cuestionario llega igual: 100–300 preguntas, una fecha límite y un fundador respondiendo de madrugada.",
-                                                  "El riesgo real no es tardar. Es responder «Yes» a un control que no existe: eso se convierte después en un problema de contrato."],
+                                                  "El riesgo mayor no es tardar. Es responder «Yes» a un control que no existe: eso se convierte después en un problema de contrato."],
            "prob_src": "Fuente (proveedor)", "proof_h": "Medido con 200 preguntas",
            "proof": [(pct(C["propuestas_con_cita_correcta_pct"], True), "de las respuestas propuestas citan el párrafo correcto"), (pct(C["cobertura_pct"], True), "de las preguntas reciben propuesta con cita"),
                      (pct(C["a_revision_humana_pct"], True), "quedan marcadas para que el dueño las revise"), (str(C["yes_sin_evidencia"]), "respuestas «Yes» sin evidencia")],
@@ -130,7 +130,7 @@ T = {
                    "estimado": "Estimación", "asunto": "Solicitud de cuestionario de seguridad"},
            "cfg_btn": "Enviarme esta solicitud",
            "trust_h": "Trust page", "trust_p": "Una página pública que responde la mitad del cuestionario antes de que llegue: controles, subprocesadores, documentos bajo NDA, hoja de ruta y contacto de seguridad. Se genera de las mismas políticas que sus respuestas, así que nunca se contradicen. Un control sale como «In place» solo con evidencia. La publica usted en su dominio (usted cambia el DNS, no yo).",
-           "trust_l": "Trust page de ejemplo (empresa ficticia)",
+           "trust_l": "Trust page de ejemplo (empresa ficticia)", "trust_mas": "Trust page: qué recibe y cómo se publica", "pol_mas": "Paquete de políticas: cómo se adapta",
            "no_h": "Lo que no hago", "no": ["Inventar controles: sin documento no hay «Yes»", "Auditar ni certificar nada, ni emitir informes SOC 2 o ISO 27001", "Enviar las respuestas a su cliente ni entrar en su portal por usted",
                                           "Mandar sus documentos a servicios de IA de terceros sin su consentimiento por escrito", "Dar asesoría legal"],
            "docs_h": "Plantillas y documentos", "pols_h": "Paquete inicial de políticas (borradores a adoptar, en inglés)",
@@ -142,10 +142,126 @@ T = {
 }
 
 
-def head(lang, t):
+# Páginas propias de los dos productos que se venden aparte (Creem): trust page y paquete de políticas.
+# Solo hechos del repo: negocio/TRUST-PAGE.md, negocio/politicas/, servicio/alcance.py, CONTRATO.md y CREEM-PRODUCTOS.md.
+CREEM = json.loads((ROOT / "negocio" / "creem-links.json").read_text(encoding="utf-8"))
+creem_url = lambda nombre: next(l["url"] for l in CREEM if l["nombre"] == nombre)
+POL_ES = ["Seguridad de la información", "Control de acceso", "Cifrado y claves", "Respuesta a incidentes", "Continuidad del negocio y copias de seguridad",
+          "Proveedores y subprocesadores", "Desarrollo seguro", "Protección y conservación de datos"]
+PRODUCTOS = {
+    "trust": {"creem": "Trust page setup", "en": {
+        "path": "/trust-page/", "h1": "Trust page setup for startups: a security page on your own domain",
+        "intro": "A static trust page generated from your own policies and evidence: controls, subprocessors, documents available under NDA, a roadmap and your security contact. I deliver the folder; you publish it on your own domain.",
+        "precio": f"US${TRUST_PAGE} one-time. It is included in the monthly plans, which also keep it up to date.",
+        "cta": f"Order the trust page for US${TRUST_PAGE}",
+        "secciones": [("What the page shows", [
+            "A header with your company name, one sentence on the data you protect and the line “Self-reported controls; this is not an audit report”, unless you have one.",
+            "Controls grouped by area: access, encryption, infrastructure and monitoring, development, resilience, incidents, people and vendors, privacy and independent assurance.",
+            "Subprocessors: name, purpose, location and the notice you give before adding one.",
+            "Documents under NDA, such as your policy set, incident response plan, continuity plan, architecture overview and DPA. The request button opens an email to your security contact.",
+            "A roadmap with what is planned and when. Honest gaps build more trust than silence.",
+            "Your security contact and a /.well-known/security.txt file, plus the date of the last update."]),
+            ("Rules the page follows", [
+            "A control shows “In place” only if a policy says it is implemented and there is evidence. Otherwise it shows “In progress” or “Not yet”.",
+            "It is generated from the same policies and evidence as your questionnaire answers, so the two never contradict each other.",
+            "No logos of standards or frameworks you don't hold, and no “compliant” or “audited” unless a report exists.",
+            "Static HTML, no trackers and a strict Content-Security-Policy."]),
+            ("How it gets published", [
+            "I deliver the static folder (HTML and CSS) with a short README.",
+            "You choose a host you control: Vercel, Netlify, Cloudflare Pages or GitHub Pages. I can do this step inside your account only if you invite me.",
+            "You add a CNAME record such as trust.yourdomain.com pointing to that host. I never change your DNS.",
+            "You add a “Security” or “Trust” link in your website footer and set up your security mailbox.",
+            "We check together that HTTPS works, the page loads without trackers and the NDA request links open an email."])],
+        "ejemplo": "Example trust page generated from fictitious policies", "volver": "Security questionnaire answers for startups",
+        "otro_h": "Also sold separately", "no": ["Changing your DNS", "Auditing or attesting your controls", "Legal advice"]},
+        "es": {
+        "path": "/es/pagina-de-confianza/", "h1": "Trust page para startups: página de seguridad en su propio dominio",
+        "intro": "Una trust page estática generada a partir de sus propias políticas y evidencias: controles, subprocesadores, documentos disponibles bajo NDA, hoja de ruta y su contacto de seguridad. Yo le entrego la carpeta; usted la publica en su propio dominio.",
+        "precio": f"US${TRUST_PAGE}, pago único. Va incluida en los planes mensuales, que además la mantienen al día.",
+        "cta": f"Contratar la trust page por US${TRUST_PAGE}",
+        "secciones": [("Qué muestra la página", [
+            "Una cabecera con el nombre de su empresa, una frase sobre los datos que protege y la línea «Controles declarados por la empresa; esto no es un informe de auditoría», salvo que tenga uno.",
+            "Controles agrupados por área: acceso, cifrado, infraestructura y monitorización, desarrollo, resiliencia, incidentes, personas y proveedores, privacidad y garantía independiente.",
+            "Subprocesadores: nombre, finalidad, ubicación y el aviso que da antes de añadir uno.",
+            "Documentos bajo NDA, como su conjunto de políticas, plan de respuesta a incidentes, plan de continuidad, resumen de arquitectura y DPA. El botón de solicitud abre un correo a su contacto de seguridad.",
+            "Una hoja de ruta con lo previsto y cuándo. Los huecos dichos con honestidad generan más confianza que el silencio.",
+            "Su contacto de seguridad y un archivo /.well-known/security.txt, más la fecha de la última actualización."]),
+            ("Reglas que sigue la página", [
+            "Un control sale como «In place» solo si una política dice que está implantado y hay evidencia. Si no, sale «In progress» o «Not yet».",
+            "Se genera de las mismas políticas y evidencias que sus respuestas a cuestionarios, así que nunca se contradicen.",
+            "Sin logos de normas o marcos que no tenga, y sin «compliant» ni «audited» salvo que exista un informe.",
+            "HTML estático, sin rastreadores y con una Content-Security-Policy estricta."]),
+            ("Cómo se publica", [
+            "Le entrego la carpeta estática (HTML y CSS) con un README corto.",
+            "Usted elige un alojamiento que controle: Vercel, Netlify, Cloudflare Pages o GitHub Pages. Puedo hacer este paso dentro de su cuenta solo si me invita.",
+            "Usted añade un registro CNAME, por ejemplo trust.sudominio.com, que apunte a ese alojamiento. Yo nunca cambio su DNS.",
+            "Usted añade un enlace «Seguridad» o «Trust» en el pie de su web y crea su buzón de seguridad.",
+            "Comprobamos juntos que HTTPS funciona, que la página carga sin rastreadores y que los enlaces de solicitud bajo NDA abren un correo."])],
+        "ejemplo": "Trust page de ejemplo generada con políticas ficticias", "volver": "Respuestas a cuestionarios de seguridad para startups",
+        "otro_h": "También se vende aparte", "no": ["Cambiar su DNS", "Auditar ni atestiguar sus controles", "Asesoría legal"]}},
+    "pol": {"creem": "Starter policy pack adaptation", "en": {
+        "path": "/security-policy-pack/", "h1": "Security policy pack for startups, adapted to your company",
+        "intro": "Eight starter security policies adapted to your company as drafts for you to adopt, so your questionnaire answers have documents to cite. Nothing takes effect until your approver signs it off.",
+        "precio": f"US${POLITICAS['ninguna']} one-time, or US${POLITICAS['algunas']} if you already have some policies. When ordered with a questionnaire it adds {HORAS_POLITICAS['ninguna']} hours to the turnaround ({HORAS_POLITICAS['algunas']} if you have some).",
+        "cta": f"Order the policy pack for US${POLITICAS['ninguna']}",
+        "secciones": [("How the adaptation works", [
+            "Each template has blanks for your company: approver, security owner role, identity provider, review periods and similar details. I fill them in from your answers.",
+            "You delete or change every statement that is not true today. A policy that describes controls you don't have is worse than no policy, because questionnaire answers will cite it.",
+            "Each policy carries an owner, a version, the approver and a date. It is not in effect until the approver approves it and the date is filled in.",
+            "Where it applies, you choose the honest option, for example that you do not currently hold an independent attestation such as SOC 2 or ISO/IEC 27001.",
+            "The templates are written in English, the language most enterprise questionnaires use."])],
+        "volver": "Security questionnaire answers for startups", "pols_h": "The 8 policies in the pack (templates, EN)",
+        "otro_h": "Also sold separately", "no": ["Making a policy take effect: only your approver can adopt it", "Auditing or attesting your controls", "Legal advice"]},
+        "es": {
+        "path": "/es/paquete-politicas-seguridad/", "h1": "Paquete de políticas de seguridad para startups, adaptado a su empresa",
+        "intro": "Ocho políticas de seguridad iniciales adaptadas a su empresa como borradores para que las adopte, de modo que sus respuestas a cuestionarios tengan documentos que citar. Nada entra en vigor hasta que su responsable lo aprueba.",
+        "precio": f"US${POLITICAS['ninguna']}, pago único, o US${POLITICAS['algunas']} si ya tiene algunas políticas. Si lo pide con un cuestionario, suma {HORAS_POLITICAS['ninguna']} horas al plazo ({HORAS_POLITICAS['algunas']} si ya tiene algunas).",
+        "cta": f"Contratar el paquete por US${POLITICAS['ninguna']}",
+        "secciones": [("Cómo se adapta", [
+            "Cada plantilla tiene huecos para su empresa: quién aprueba, el cargo responsable de seguridad, el proveedor de identidad, los periodos de revisión y datos parecidos. Los relleno con sus respuestas.",
+            "Usted borra o cambia toda afirmación que hoy no sea cierta. Una política que describe controles que no tiene es peor que no tenerla, porque las respuestas a los cuestionarios la van a citar.",
+            "Cada política lleva responsable, versión, quién la aprueba y fecha. No está en vigor hasta que su responsable la aprueba y se pone la fecha.",
+            "Donde aplica, usted elige la opción honesta, por ejemplo que hoy no tiene una atestación independiente como SOC 2 o ISO/IEC 27001.",
+            "Las plantillas están en inglés, el idioma de la mayoría de los cuestionarios de empresas grandes."])],
+        "volver": "Respuestas a cuestionarios de seguridad para startups", "pols_h": "Las 8 políticas del paquete (plantillas, en inglés)",
+        "otro_h": "También se vende aparte", "no": ["Poner una política en vigor: solo su responsable puede adoptarla", "Auditar ni atestiguar sus controles", "Asesoría legal"]}},
+}
+PT = {"en": {"o": "or", "cal": "book 15 minutes first", "precio_h": "Price and how to order", "no_h": "Not included", "pago": "Payment through Creem, which handles tax and the invoice."},
+      "es": {"o": "o", "cal": "agende 15 minutos antes", "precio_h": "Precio y cómo contratar", "no_h": "Lo que no incluye", "pago": "El pago se hace con Creem, que se ocupa de los impuestos y la factura."}}
+
+
+def producto(lang, clave) -> str:
+    pr, t, pt = PRODUCTOS[clave], T[lang], PT[lang]
+    d, otro = pr[lang], ("es" if lang == "en" else "en")
+    tt = {"title": d["h1"], "desc": d["intro"], "path": d["path"]}
+    ld = {"@context": "https://schema.org", "@type": "Service", "name": d["h1"], "description": d["intro"], "provider": {"@type": "Person", "name": "Jeremy López", "email": MAIL}}
+    secs = "".join(f'<section aria-labelledby="h-s{i}"><h2 id="h-s{i}">{E(h)}</h2><ul class="lista">{"".join(f"<li>{E(x)}</li>" for x in items)}</ul></section>'
+                   for i, (h, items) in enumerate(d["secciones"]))
+    if clave == "trust":
+        extra = f'<p><a href="{PP12}/trust/" hreflang="en">{E(d["ejemplo"])}</a></p>'
+        secs = secs.replace("</ul></section>", f"</ul>{extra}</section>", 1)
+    else:
+        nombres = [n for _, n in POLS] if lang == "en" else POL_ES
+        secs = (f'<section aria-labelledby="h-pols"><h2 id="h-pols">{E(d["pols_h"])}</h2><ul class="cols2">'
+                + "".join(f'<li><a href="/docs/politicas/{f}" hreflang="en">{E(n)}</a></li>' for (f, _), n in zip(POLS, nombres)) + "</ul></section>" + secs)
+    k2 = "pol" if clave == "trust" else "trust"
+    return head(lang, tt, (pr["en"]["path"], pr["es"]["path"])) + f"""<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
+<body><a class="skip" href="#main">{t["skip"]}</a>
+<header class="hallmark"><div class="bar"><a class="tag" href="{t["path"]}">{E(d["volver"])}</a><a href="{pr[otro]["path"]}" hreflang="{otro}" lang="{otro}">{t["ol"]}</a></div>
+<div class="hero"><h1>{E(d["h1"])}</h1><p class="sub">{E(d["intro"])}</p><p class="sub precio-linea">{E(d["precio"])}</p>
+<p class="acciones"><a class="cta" href="{creem_url(pr["creem"])}" rel="noopener">{E(d["cta"])}</a> <span>{pt["o"]} <a href="{CAL}">{pt["cal"]}</a></span></p></div></header>
+<main id="main" class="wrap">{secs}
+<section id="comprar" aria-labelledby="h-precio"><h2 id="h-precio">{pt["precio_h"]}</h2><p>{E(d["precio"])} {pt["pago"]}</p>
+<h3>{pt["no_h"]}</h3><ul class="no">{"".join(f"<li>{E(x)}</li>" for x in d["no"])}</ul></section>
+<section id="contacto" aria-labelledby="h-otro"><h2 id="h-otro">{E(d["otro_h"])}</h2><ul><li><a href="{PRODUCTOS[k2][lang]["path"]}">{E(PRODUCTOS[k2][lang]["h1"])}</a></li>
+<li><a href="{t["path"]}">{E(d["volver"])}</a></li></ul><p><a href="mailto:{MAIL}">{MAIL}</a></p></section>
+</main><footer class="wrap"><p>{t["foot"]} · <a href="{REPO}">GitHub</a></p></footer></body></html>"""
+
+
+def head(lang, t, alt=("/security-questionnaires/", "/es/cuestionarios-seguridad/")):
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(t["title"])}</title><meta name="description" content="{E(t["desc"])}"><link rel="canonical" href="{URL}{t["path"]}">
-<link rel="alternate" hreflang="en" href="{URL}/security-questionnaires/"><link rel="alternate" hreflang="es" href="{URL}/es/cuestionarios-seguridad/">
+<link rel="alternate" hreflang="en" href="{URL}{alt[0]}"><link rel="alternate" hreflang="es" href="{URL}{alt[1]}">
 <meta property="og:title" content="{E(t["title"])}"><meta property="og:description" content="{E(t["desc"])}"><meta property="og:image" content="{URL}/og.png">
 <meta name="theme-color" content="#0f2a24"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/site.css">"""
 
@@ -193,7 +309,7 @@ def page(lang) -> str:
     return head(lang, t) + f"""<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
-<div class="hero"><p class="reg">{t["reg"]}</p><h1>{E(t["h1"])}</h1><p class="sub">{E(t["hero"])}</p>
+<div class="hero"><h1>{E(t["h1"])}</h1><p class="sub">{E(t["hero"])}</p>
 <p class="acciones"><a class="cta" href="#cfg">{t["cta"]}</a><a class="cta sec" href="{CAL}">{t["cta2"]}</a></p>{hoja(t)}</div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-prob"><h2 id="h-prob">{t["prob_h"]}</h2><ul class="lista">{"".join(f"<li>{E(x)}</li>" for x in t["prob"])}</ul>
@@ -203,11 +319,11 @@ def page(lang) -> str:
 <section aria-labelledby="h-price"><h2 id="h-price">{t["price_h"]}</h2><div class="planes">{niveles}</div>
 <h3>{t["extra_h"]}</h3><ul class="lista">{"".join(f"<li>{E(x)}</li>" for x in t["extra"])}</ul><h3>{t["plan_h"]}</h3><div class="planes">{planes}</div><p>{E(t["price_n"])}</p></section>
 <section id="cfg" aria-labelledby="h-cfg"><h2 id="h-cfg">{t["cfg_h"]}</h2><p class="lead">{E(t["cfg_p"])}</p>
-<div class="cfg"><form id="estimador" class="form-cfg">{form}<button class="cta" type="submit">{t["cfg_btn"]}</button></form><div class="salida"><dl class="cfg-out" aria-live="polite">{salida}</dl><p id="a-urgente" class="nota-urg" aria-live="polite"></p></div></div>
+<div class="cfg"><form id="estimador" class="form-cfg">{form}<button class="cta sec" type="submit">{t["cfg_btn"]}</button></form><div class="salida"><dl class="cfg-out" aria-live="polite">{salida}</dl><p id="a-urgente" class="nota-urg" aria-live="polite"></p></div></div>
 <script type="application/json" id="datos-alcance">{json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")}</script></section>
-<section aria-labelledby="h-trust"><h2 id="h-trust">{t["trust_h"]}</h2><p class="lead">{E(t["trust_p"])}</p><p><a class="cta" href="{PP12}/trust/" hreflang="en">{t["trust_l"]}</a></p></section>
+<section aria-labelledby="h-trust"><h2 id="h-trust">{t["trust_h"]}</h2><p class="lead">{E(t["trust_p"])}</p><p><a href="{PRODUCTOS["trust"][lang]["path"]}">{t["trust_mas"]}</a> · <a href="{PP12}/trust/" hreflang="en">{t["trust_l"]}</a></p></section>
 <section aria-labelledby="h-no"><h2 id="h-no">{t["no_h"]}</h2><ul class="no">{"".join(f"<li>{E(x)}</li>" for x in t["no"])}</ul></section>
-<section aria-labelledby="h-docs"><h2 id="h-docs">{t["docs_h"]}</h2><ul>{docs}</ul><h3>{t["pols_h"]}</h3><ul class="cols2">{pols}</ul></section>
+<section aria-labelledby="h-docs"><h2 id="h-docs">{t["docs_h"]}</h2><ul>{docs}</ul><h3>{t["pols_h"]}</h3><ul class="cols2">{pols}</ul><p><a href="{PRODUCTOS["pol"][lang]["path"]}">{t["pol_mas"]}</a></p></section>
 <section aria-labelledby="h-faq"><h2 id="h-faq">{t["faq_h"]}</h2>{faq}</section>
 <section id="contacto" aria-labelledby="h-c"><h2 id="h-c">{"Contacto" if es else "Contact"}</h2><p><a href="mailto:{MAIL}">{MAIL}</a> · <a href="{CAL}">{t["cta2"]}</a></p></section>
 </main><footer class="wrap"><p>{t["foot"]} · <a href="{REPO}">GitHub</a></p></footer><script src="/alcance.js"></script></body></html>"""
@@ -229,9 +345,14 @@ def main():
     for lang, rutas in (("en", ("", "security-questionnaires")), ("es", ("es", "es/cuestionarios-seguridad"))):
         for r in rutas:
             (SITE / r / "index.html").write_text(page(lang), encoding="utf-8")
+    for clave, pr in PRODUCTOS.items():
+        for lang in ("en", "es"):
+            destino = SITE / pr[lang]["path"].strip("/") / "index.html"
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            destino.write_text(producto(lang, clave), encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\n", encoding="utf-8")
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                      + "".join(f"<url><loc>{URL}{p}</loc></url>" for p in ("/security-questionnaires/", "/es/cuestionarios-seguridad/")) + "</urlset>\n", encoding="utf-8")
+                                      + "".join(f"<url><loc>{URL}{p}</loc></url>" for p in ("/security-questionnaires/", "/es/cuestionarios-seguridad/", *(pr[l]["path"] for pr in PRODUCTOS.values() for l in ("en", "es")))) + "</urlset>\n", encoding="utf-8")
     print("site/ listo:", sum(1 for _ in SITE.rglob("*") if _.is_file()), "archivos")
 
 

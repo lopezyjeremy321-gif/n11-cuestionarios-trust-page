@@ -19,8 +19,8 @@ sys.path.insert(0, str(ROOT))
 from servicio.alcance import estimar  # noqa: E402
 
 TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"]
-PAGINAS = ("/security-questionnaires/", "/es/cuestionarios-seguridad/", "/", "/es/")
-PUERTO = 4621
+PAGINAS = ("/security-questionnaires/", "/es/cuestionarios-seguridad/", "/", "/es/", "/trust-page/", "/es/pagina-de-confianza/", "/security-policy-pack/", "/es/paquete-politicas-seguridad/")
+PUERTO = 5122
 
 
 class Q(SimpleHTTPRequestHandler):
